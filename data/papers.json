@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "year_from": 2025,
   "items": [
     {
@@ -151,6 +151,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "A Model-Based Decision Analysis for Aquaculture Site Selection in Fjords",
+          "date": "2026-11-19",
+          "venue": "",
+          "link": "https://eu-opensci.org/index.php/aqua/article/download/70799/15214"
+        },
+        {
           "title": "Investigating the wind\u2013wave interaction on mean wind and turbulence structure using COAWST with WRF-LES during a storm event",
           "date": "2026-11-03",
           "venue": "",
@@ -173,12 +179,6 @@
           "date": "2026-10-01",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S2468013326001907/pdf"
-        },
-        {
-          "title": "Modeling of tidal stream energy resources near Rigolet, Nunatsiavut (Labrador, Canada) to assess energy transition options for a diesel power-reliant northern community",
-          "date": "2026-09-30",
-          "venue": "",
-          "link": "https://iopscience.iop.org/article/10.1088/2753-3751/aea90d/pdf"
         }
       ]
     },
@@ -186,6 +186,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Delft3D\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Ecosystem services provision as a function of restoration scale in Arcachon Bay, France",
+          "date": "2026-11-27",
+          "venue": "",
+          "link": "https://natureconservation.pensoft.net/article/180613/download/pdf/"
+        },
         {
           "title": "Three-Dimensional Eulerian\u2013Lagrangian Modelling of Coastal Sediment Transport: Numerical Validation and Implications for Subsea Infrastructure in the Gulf of Mexico",
           "date": "2026-11-26",
@@ -209,12 +215,6 @@
           "date": "2026-11-25",
           "venue": "",
           "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL126237"
-        },
-        {
-          "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://arxiv.org/pdf/2611.34925"
         }
       ]
     },

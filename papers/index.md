@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-11-28** · Showing results since **2025**_
+_Last update: **2026-11-29** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -49,21 +49,21 @@ _Last update: **2026-11-28** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [A Model-Based Decision Analysis for Aquaculture Site Selection in Fjords](https://eu-opensci.org/index.php/aqua/article/download/70799/15214) · 2026-11-19
 - [Investigating the wind–wave interaction on mean wind and turbulence structure using COAWST with WRF-LES during a storm event](https://wes.copernicus.org/articles/11/4077/2026/wes-11-4077-2026.pdf) · 2026-11-03
 - [Spatiotemporal dynamics of hydrodynamics and water quality in Liaodong Bay under seasonal ice cover: A coupled 3D modeling and WQI assessment](https://www.sciencedirect.com/science/article/pii/S1385110126000882/pdf) · 2026-10-13
 - [Evaluation of multiport diffuser configurations for desalination brine discharge along the Makran coast, Gulf of Oman](https://www.sciencedirect.com/science/article/pii/S1944398626003747/pdf) · 2026-10-01
 - [A review of overflow-induced source terms and plume dynamics in trailing suction hopper dredging: mechanisms, modeling, and management](https://www.sciencedirect.com/science/article/pii/S2468013326001907/pdf) · 2026-10-01
-- [Modeling of tidal stream energy resources near Rigolet, Nunatsiavut (Labrador, Canada) to assess energy transition options for a diesel power-reliant northern community](https://iopscience.iop.org/article/10.1088/2753-3751/aea90d/pdf) · 2026-09-30
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Delft3D"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Ecosystem services provision as a function of restoration scale in Arcachon Bay, France](https://natureconservation.pensoft.net/article/180613/download/pdf/) · 2026-11-27
 - [Three-Dimensional Eulerian–Lagrangian Modelling of Coastal Sediment Transport: Numerical Validation and Implications for Subsea Infrastructure in the Gulf of Mexico](https://journals.nasspublishing.com/index.php/sms/article/download/117476) · 2026-11-26
 - [Wave overtopping load transmission and landward revetment stability on a sloping sea dike with varying crest widths](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000340/pdf) · 2026-11-25
 - [A Depth‐Averaged Discontinuous Galerkin Morphodynamic Model With Orthogonal Bubble Function‐Based Boundary Treatment](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026WR043808) · 2026-11-25
 - [Hydrodynamic Nonlinear Interactions in River‐Dominated Deltas: Wax Lake Delta (Louisiana, USA)](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL126237) · 2026-11-25
-- [One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](https://arxiv.org/pdf/2611.34925) · 2026-11-25
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Wavewatch"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
