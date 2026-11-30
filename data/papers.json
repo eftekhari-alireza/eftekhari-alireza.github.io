@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "year_from": 2025,
   "items": [
     {
@@ -49,6 +49,18 @@
           "link": "http://www.hrpub.org/download/20261030/CEA16-14845734.pdf"
         },
         {
+          "title": "Beyond the Surface: Synergistic Assimilation of SWOT and In Situ Observations to Resolve a Small Mesoscale Intrathermocline Eddy",
+          "date": "2026-11-28",
+          "venue": "",
+          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL124374"
+        },
+        {
+          "title": "A unified eigenvalue-based mathematical model of three-layer stratified ocean flow across shallow-, intermediate-, and deep-water regimes under modified gravity and Coriolis rotation",
+          "date": "2026-11-28",
+          "venue": "",
+          "link": "https://link.springer.com/content/pdf/10.1007/s44289-026-00194-6.pdf"
+        },
+        {
           "title": "Methodological framework for tsunami risk assessment in port facilities",
           "date": "2026-11-25",
           "venue": "",
@@ -59,18 +71,6 @@
           "date": "2026-11-25",
           "venue": "",
           "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6179/egusphere-2026-6179.pdf"
-        },
-        {
-          "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://arxiv.org/pdf/2611.34925"
-        },
-        {
-          "title": "Hybrid plasma actuation and vibrating flap for unsteady flow control of NACA 4412 airfoil: CFD-deep learning analysis",
-          "date": "2026-11-24",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S2215098626003307/pdf"
         }
       ]
     },

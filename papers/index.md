@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-11-29** · Showing results since **2025**_
+_Last update: **2026-11-30** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -20,10 +20,10 @@ _Last update: **2026-11-29** · Showing results since **2025**_
 
 **Recent items (OpenAlex):**
 - [Numerical Analysis of the Cofferdam Partial Collapse that Occurred during its Construction](http://www.hrpub.org/download/20261030/CEA16-14845734.pdf) · 2026-12-01
+- [Beyond the Surface: Synergistic Assimilation of SWOT and In Situ Observations to Resolve a Small Mesoscale Intrathermocline Eddy](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL124374) · 2026-11-28
+- [A unified eigenvalue-based mathematical model of three-layer stratified ocean flow across shallow-, intermediate-, and deep-water regimes under modified gravity and Coriolis rotation](https://link.springer.com/content/pdf/10.1007/s44289-026-00194-6.pdf) · 2026-11-28
 - [Methodological framework for tsunami risk assessment in port facilities](https://doi.org/10.5194/nhess-26-6055-2026) · 2026-11-25
 - [roboelf V1.0.0 - a GPU-accelerated offline marine biogeochemistry modelling framework - Part 1: General model description](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6179/egusphere-2026-6179.pdf) · 2026-11-25
-- [One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics](https://arxiv.org/pdf/2611.34925) · 2026-11-25
-- [Hybrid plasma actuation and vibrating flap for unsteady flow control of NACA 4412 airfoil: CFD-deep learning analysis](https://www.sciencedirect.com/science/article/pii/S2215098626003307/pdf) · 2026-11-24
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
