@@ -1,191 +1,42 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "year_from": 2025,
   "items": [
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) CROCO",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": [
-        {
-          "title": "A Regional Subseasonal-to-Seasonal (S2S) Ocean-Atmosphere Forecast System for Peru and Ecuador",
-          "date": "2026-11-18",
-          "venue": "",
-          "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3371/egusphere-2026-3371.pdf"
-        },
-        {
-          "title": "An entropy-stable splitting strategy for a hyperbolic dispersive shallow-water model on unstructured meshes",
-          "date": "2026-11-13",
-          "venue": "",
-          "link": "https://arxiv.org/pdf/2611.18166"
-        },
-        {
-          "title": "Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur",
-          "date": "2026-11-10",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1817735/pdf"
-        },
-        {
-          "title": "Role of submesoscale processes in saltwater transport in the Baltic Sea: results from a high-resolution modelling study",
-          "date": "2026-11-07",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0272771426006906/pdf"
-        },
-        {
-          "title": "Estimating Vertical Ocean Velocity from Horizontal Currents: Linear and Depth-Conditional Neural-Network Approaches on a High-Resolution Regional Ocean Model",
-          "date": "2026-11-05",
-          "venue": "",
-          "link": "https://arxiv.org/pdf/2611.07969"
-        }
-      ]
+      "openalex": []
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) ROMS",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": [
-        {
-          "title": "Numerical Analysis of the Cofferdam Partial Collapse that Occurred during its Construction",
-          "date": "2026-12-01",
-          "venue": "",
-          "link": "http://www.hrpub.org/download/20261030/CEA16-14845734.pdf"
-        },
-        {
-          "title": "A high-resolution, submesoscale-resolving ocean model of South East Queensland (ROMS v4.2)",
-          "date": "2026-11-30",
-          "venue": "",
-          "link": "https://gmd.copernicus.org/articles/19/11457/2026/gmd-19-11457-2026.pdf"
-        },
-        {
-          "title": "Beyond the Surface: Synergistic Assimilation of SWOT and In Situ Observations to Resolve a Small Mesoscale Intrathermocline Eddy",
-          "date": "2026-11-28",
-          "venue": "",
-          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL124374"
-        },
-        {
-          "title": "A unified eigenvalue-based mathematical model of three-layer stratified ocean flow across shallow-, intermediate-, and deep-water regimes under modified gravity and Coriolis rotation",
-          "date": "2026-11-28",
-          "venue": "",
-          "link": "https://link.springer.com/content/pdf/10.1007/s44289-026-00194-6.pdf"
-        },
-        {
-          "title": "Methodological framework for tsunami risk assessment in port facilities",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://doi.org/10.5194/nhess-26-6055-2026"
-        }
-      ]
+      "openalex": []
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) FVCOM",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": [
-        {
-          "title": "Contrasting biodiversity patterns across trophic levels in two Svalbard fjords: effects of Atlantic influence and physical isolation",
-          "date": "2026-11-24",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-11349070/latest.pdf"
-        },
-        {
-          "title": "Marine ecological responses to thermal discharge from nuclear and coal-fired power plants: a review focusing on seawater quality, plankton, and microorganisms",
-          "date": "2026-11-20",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2006926/pdf"
-        },
-        {
-          "title": "Estuarine saltwater intrusion research needs to move beyond hazard assessment towards adaptation-ready evidence",
-          "date": "2026-11-20",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-11628039/latest.pdf"
-        },
-        {
-          "title": "Tidal asymmetry response to natural shoreline restoration on the western Yellow Sea coast",
-          "date": "2026-11-19",
-          "venue": "",
-          "link": "https://doi.org/10.2139/ssrn.7418213"
-        },
-        {
-          "title": "Hydrodynamic controls on harmful algal bloom connectivity in an estuarine system: insights for monitoring",
-          "date": "2026-11-07",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0304380026004291/pdf"
-        }
-      ]
+      "openalex": []
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 21\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": [
-        {
-          "title": "Balancing hard structures and beach nourishment to combat Mediterranean coastal retreat",
-          "date": "2026-11-26",
-          "venue": "",
-          "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01286-3.pdf"
-        },
-        {
-          "title": "Assessment of Tidal Impact on Storm Surges in the Northern Coastal Area of Vietnam",
-          "date": "2026-11-22",
-          "venue": "",
-          "link": "https://doi.org/10.1007/978-981-92-6722-4_200"
-        },
-        {
-          "title": "Transfer learning-enhanced physics-informed neural networks for efficient simulation of river flood in complex large-scale river systems",
-          "date": "2026-11-10",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-11382325/latest.pdf"
-        },
-        {
-          "title": "Southern South China Sea is a climate resilient hub for offshore finfish production",
-          "date": "2026-11-05",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0144860926001615/pdf"
-        },
-        {
-          "title": "Hydrodynamic and Sediment Transport Modeling for Evaluating the Effectiveness of Coastal Protection Structures in Pulau Baai Port",
-          "date": "2026-11-01",
-          "venue": "",
-          "link": "https://iopscience.iop.org/article/10.1088/1755-1315/1681/1/012085/pdf"
-        }
-      ]
+      "openalex": []
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 3\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": [
-        {
-          "title": "A Model-Based Decision Analysis for Aquaculture Site Selection in Fjords",
-          "date": "2026-11-19",
-          "venue": "",
-          "link": "https://eu-opensci.org/index.php/aqua/article/download/70799/15214"
-        },
-        {
-          "title": "Investigating the wind\u2013wave interaction on mean wind and turbulence structure using COAWST with WRF-LES during a storm event",
-          "date": "2026-11-03",
-          "venue": "",
-          "link": "https://wes.copernicus.org/articles/11/4077/2026/wes-11-4077-2026.pdf"
-        },
-        {
-          "title": "Spatiotemporal dynamics of hydrodynamics and water quality in Liaodong Bay under seasonal ice cover: A coupled 3D modeling and WQI assessment",
-          "date": "2026-10-13",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S1385110126000882/pdf"
-        },
-        {
-          "title": "Evaluation of multiport diffuser configurations for desalination brine discharge along the Makran coast, Gulf of Oman",
-          "date": "2026-10-01",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S1944398626003747/pdf"
-        },
-        {
-          "title": "A review of overflow-induced source terms and plume dynamics in trailing suction hopper dredging: mechanisms, modeling, and management",
-          "date": "2026-10-01",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S2468013326001907/pdf"
-        }
-      ]
+      "openalex": []
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Delft3D\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Seasonal assessment of tidal current energy potential in a macrotidal ria estuary of the Eastern Amazon, Brazil",
+          "date": "2026-12-01",
+          "venue": "",
+          "link": "https://link.springer.com/content/pdf/10.1007/s10236-026-01879-4.pdf"
+        },
         {
           "title": "Ecosystem services provision as a function of restoration scale in Arcachon Bay, France",
           "date": "2026-11-27",
@@ -209,12 +60,6 @@
           "date": "2026-11-25",
           "venue": "",
           "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026WR043808"
-        },
-        {
-          "title": "Hydrodynamic Nonlinear Interactions in River\u2010Dominated Deltas: Wax Lake Delta (Louisiana, USA)",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026GL126237"
         }
       ]
     },
@@ -222,6 +67,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Physics-embedded neural spectral wave model",
+          "date": "2026-11-27",
+          "venue": "",
+          "link": "https://doi.org/10.1126/sciadv.aei3813"
+        },
         {
           "title": "Deep-learning prediction of high-frequency sea-level oscillations in the Adriatic Sea",
           "date": "2026-11-26",
@@ -245,12 +96,6 @@
           "date": "2026-11-25",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S0141118726004268/pdf"
-        },
-        {
-          "title": "A consistent generalised kinetic equation for damped ocean waves",
-          "date": "2026-11-24",
-          "venue": "",
-          "link": "https://arxiv.org/pdf/2611.32589"
         }
       ]
     }
