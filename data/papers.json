@@ -1,36 +1,209 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "year_from": 2025,
   "items": [
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) CROCO",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": []
+      "openalex": [
+        {
+          "title": "A Regional Subseasonal-to-Seasonal (S2S) Ocean-Atmosphere Forecast System for Peru and Ecuador",
+          "date": "2026-11-18",
+          "venue": "",
+          "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3371/egusphere-2026-3371.pdf"
+        },
+        {
+          "title": "An entropy-stable splitting strategy for a hyperbolic dispersive shallow-water model on unstructured meshes",
+          "date": "2026-11-13",
+          "venue": "",
+          "link": "https://arxiv.org/pdf/2611.18166"
+        },
+        {
+          "title": "Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur",
+          "date": "2026-11-10",
+          "venue": "",
+          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1817735/pdf"
+        },
+        {
+          "title": "Role of submesoscale processes in saltwater transport in the Baltic Sea: results from a high-resolution modelling study",
+          "date": "2026-11-07",
+          "venue": "",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0272771426006906/pdf"
+        },
+        {
+          "title": "Estimating Vertical Ocean Velocity from Horizontal Currents: Linear and Depth-Conditional Neural-Network Approaches on a High-Resolution Regional Ocean Model",
+          "date": "2026-11-05",
+          "venue": "",
+          "link": "https://arxiv.org/pdf/2611.07969"
+        }
+      ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) ROMS",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": []
+      "openalex": [
+        {
+          "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://doi.org/10.1016/j.epsl.2026.120505"
+        },
+        {
+          "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
+        },
+        {
+          "title": "Comparison between near-inertial oscillations and near-inertial internal waves induced by a cyclone passage in the deep ocean",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://www.sciopen.com/local/article_pdf/10.26599/OCEAN.2026.9470028.pdf"
+        },
+        {
+          "title": "Preliminary Assessment of the Dermo-Cosmetic Potential of Native and Invasive Adriatic Macroalgae: Antioxidative Activity, DTNB-Reactive Thiol Content and Antimicrobial Activity",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://www.mdpi.com/2077-1312/14/23/2310/pdf"
+        },
+        {
+          "title": "Best practices in deep learning for oceanography",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7469/egusphere-2026-7469.pdf"
+        }
+      ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) FVCOM",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": []
+      "openalex": [
+        {
+          "title": "Hydrodynamic performance analysis of horizontal-axis hydraulic turbines in a compact tandem arrangement",
+          "date": "2027-01-01",
+          "venue": "",
+          "link": "https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf"
+        },
+        {
+          "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://doi.org/10.1016/j.epsl.2026.120505"
+        },
+        {
+          "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
+        },
+        {
+          "title": "Land\u2013Sea Coupled Modeling of Coastal Algal Blooms Integrating Remote Sensing Observations",
+          "date": "2026-11-30",
+          "venue": "",
+          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026WR043609"
+        },
+        {
+          "title": "Contrasting biodiversity patterns across trophic levels in two Svalbard fjords: effects of Atlantic influence and physical isolation",
+          "date": "2026-11-24",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11349070/latest.pdf"
+        }
+      ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 21\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": []
+      "openalex": [
+        {
+          "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
+        },
+        {
+          "title": "Influence of trial dredged-trough geometry on the siltation performance of a sacrificial sediment buffer at a coastal seawater intake",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2014655/pdf"
+        },
+        {
+          "title": "Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11846555/latest.pdf"
+        },
+        {
+          "title": "Seasonal Variations in Wave Energy and Associated Longshore Sediment Transport Dynamics along the Andhra Pradesh Coast, India",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11684610/latest.pdf"
+        },
+        {
+          "title": "Numerical Modeling of Sedimentation Rates in the Semi-Enclosed Waters of Koarmatim Dock Basin, Surabaya",
+          "date": "2026-12-01",
+          "venue": "",
+          "link": "https://journal.itk.ac.id/index.php/ismatech/article/view/8482409"
+        }
+      ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 3\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
-      "openalex": []
+      "openalex": [
+        {
+          "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
+        },
+        {
+          "title": "Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11846555/latest.pdf"
+        },
+        {
+          "title": "A Model-Based Decision Analysis for Aquaculture Site Selection in Fjords",
+          "date": "2026-11-19",
+          "venue": "",
+          "link": "https://eu-opensci.org/index.php/aqua/article/download/70799/15214"
+        },
+        {
+          "title": "Investigating the wind\u2013wave interaction on mean wind and turbulence structure using COAWST with WRF-LES during a storm event",
+          "date": "2026-11-03",
+          "venue": "",
+          "link": "https://wes.copernicus.org/articles/11/4077/2026/wes-11-4077-2026.pdf"
+        },
+        {
+          "title": "Spatiotemporal dynamics of hydrodynamics and water quality in Liaodong Bay under seasonal ice cover: A coupled 3D modeling and WQI assessment",
+          "date": "2026-10-13",
+          "venue": "",
+          "link": "https://www.sciencedirect.com/science/article/pii/S1385110126000882/pdf"
+        }
+      ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Delft3D\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
+        },
+        {
+          "title": "Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11846555/latest.pdf"
+        },
+        {
+          "title": "Seasonal Variations in Wave Energy and Associated Longshore Sediment Transport Dynamics along the Andhra Pradesh Coast, India",
+          "date": "2026-12-02",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11684610/latest.pdf"
+        },
         {
           "title": "Seasonal assessment of tidal current energy potential in a macrotidal ria estuary of the Eastern Amazon, Brazil",
           "date": "2026-12-01",
@@ -42,24 +215,6 @@
           "date": "2026-11-27",
           "venue": "",
           "link": "https://natureconservation.pensoft.net/article/180613/download/pdf/"
-        },
-        {
-          "title": "Three-Dimensional Eulerian\u2013Lagrangian Modelling of Coastal Sediment Transport: Numerical Validation and Implications for Subsea Infrastructure in the Gulf of Mexico",
-          "date": "2026-11-26",
-          "venue": "",
-          "link": "https://journals.nasspublishing.com/index.php/sms/article/download/117476"
-        },
-        {
-          "title": "Wave overtopping load transmission and landward revetment stability on a sloping sea dike with varying crest widths",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000340/pdf"
-        },
-        {
-          "title": "A Depth\u2010Averaged Discontinuous Galerkin Morphodynamic Model With Orthogonal Bubble Function\u2010Based Boundary Treatment",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026WR043808"
         }
       ]
     },
@@ -67,6 +222,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
+          "date": "2026-12-03",
+          "venue": "",
+          "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
+        },
         {
           "title": "Physics-embedded neural spectral wave model",
           "date": "2026-11-27",
@@ -90,12 +251,6 @@
           "date": "2026-11-25",
           "venue": "",
           "link": "https://os.copernicus.org/articles/22/3811/2026/os-22-3811-2026.pdf"
-        },
-        {
-          "title": "Wave energy resource assessment in the Mediterranean Sea: A critical review and future perspectives",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0141118726004268/pdf"
         }
       ]
     }
