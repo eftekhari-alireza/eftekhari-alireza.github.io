@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "year_from": 2025,
   "items": [
     {
@@ -46,7 +46,7 @@
           "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
           "date": "2026-12-03",
           "venue": "",
-          "link": "https://doi.org/10.1016/j.epsl.2026.120505"
+          "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf"
         },
         {
           "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
@@ -88,7 +88,7 @@
           "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
           "date": "2026-12-03",
           "venue": "",
-          "link": "https://doi.org/10.1016/j.epsl.2026.120505"
+          "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf"
         },
         {
           "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
@@ -187,6 +187,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "An artificial intelligence enhanced conceptual framework for integrated flood erosion and hydrogeomorphic modelling",
+          "date": "2026-12-04",
+          "venue": "",
+          "link": "https://link.springer.com/content/pdf/10.1007/s44288-026-00860-4.pdf"
+        },
+        {
           "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
           "date": "2026-12-03",
           "venue": "",
@@ -209,12 +215,6 @@
           "date": "2026-12-01",
           "venue": "",
           "link": "https://link.springer.com/content/pdf/10.1007/s10236-026-01879-4.pdf"
-        },
-        {
-          "title": "Ecosystem services provision as a function of restoration scale in Arcachon Bay, France",
-          "date": "2026-11-27",
-          "venue": "",
-          "link": "https://natureconservation.pensoft.net/article/180613/download/pdf/"
         }
       ]
     },
@@ -222,6 +222,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Scale\u2011Aware and Hybrid Wind Models for Extreme Ocean Wave Modelling",
+          "date": "2026-12-04",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11965076/v1.pdf?c=1796379354000"
+        },
         {
           "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
           "date": "2026-12-03",
@@ -245,12 +251,6 @@
           "date": "2026-11-26",
           "venue": "",
           "link": "https://essd.copernicus.org/preprints/essd-2026-928/essd-2026-928.pdf"
-        },
-        {
-          "title": "Assessing SWOT performance to measure waves and sea level variability over Rangiroa atoll, French Polynesia",
-          "date": "2026-11-25",
-          "venue": "",
-          "link": "https://os.copernicus.org/articles/22/3811/2026/os-22-3811-2026.pdf"
         }
       ]
     }

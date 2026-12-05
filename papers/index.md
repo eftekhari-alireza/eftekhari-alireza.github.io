@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-04** · Showing results since **2025**_
+_Last update: **2026-12-05** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -19,7 +19,7 @@ _Last update: **2026-12-04** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
-- [Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland](https://doi.org/10.1016/j.epsl.2026.120505) · 2026-12-03
+- [Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland](https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf) · 2026-12-03
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Comparison between near-inertial oscillations and near-inertial internal waves induced by a cyclone passage in the deep ocean](https://www.sciopen.com/local/article_pdf/10.26599/OCEAN.2026.9470028.pdf) · 2026-12-02
 - [Preliminary Assessment of the Dermo-Cosmetic Potential of Native and Invasive Adriatic Macroalgae: Antioxidative Activity, DTNB-Reactive Thiol Content and Antimicrobial Activity](https://www.mdpi.com/2077-1312/14/23/2310/pdf) · 2026-12-02
@@ -30,7 +30,7 @@ _Last update: **2026-12-04** · Showing results since **2025**_
 
 **Recent items (OpenAlex):**
 - [Hydrodynamic performance analysis of horizontal-axis hydraulic turbines in a compact tandem arrangement](https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf) · 2027-01-01
-- [Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland](https://doi.org/10.1016/j.epsl.2026.120505) · 2026-12-03
+- [Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland](https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf) · 2026-12-03
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Land–Sea Coupled Modeling of Coastal Algal Blooms Integrating Remote Sensing Observations](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026WR043609) · 2026-11-30
 - [Contrasting biodiversity patterns across trophic levels in two Svalbard fjords: effects of Atlantic influence and physical isolation](https://www.researchsquare.com/article/rs-11349070/latest.pdf) · 2026-11-24
@@ -59,18 +59,18 @@ _Last update: **2026-12-04** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [An artificial intelligence enhanced conceptual framework for integrated flood erosion and hydrogeomorphic modelling](https://link.springer.com/content/pdf/10.1007/s44288-026-00860-4.pdf) · 2026-12-04
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality](https://www.researchsquare.com/article/rs-11846555/latest.pdf) · 2026-12-02
 - [Seasonal Variations in Wave Energy and Associated Longshore Sediment Transport Dynamics along the Andhra Pradesh Coast, India](https://www.researchsquare.com/article/rs-11684610/latest.pdf) · 2026-12-02
 - [Seasonal assessment of tidal current energy potential in a macrotidal ria estuary of the Eastern Amazon, Brazil](https://link.springer.com/content/pdf/10.1007/s10236-026-01879-4.pdf) · 2026-12-01
-- [Ecosystem services provision as a function of restoration scale in Arcachon Bay, France](https://natureconservation.pensoft.net/article/180613/download/pdf/) · 2026-11-27
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Wavewatch"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Scale‑Aware and Hybrid Wind Models for Extreme Ocean Wave Modelling](https://www.researchsquare.com/article/rs-11965076/v1.pdf?c=1796379354000) · 2026-12-04
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Physics-embedded neural spectral wave model](https://doi.org/10.1126/sciadv.aei3813) · 2026-11-27
 - [Deep-learning prediction of high-frequency sea-level oscillations in the Adriatic Sea](https://nhess.copernicus.org/articles/26/6177/2026/nhess-26-6177-2026.pdf) · 2026-11-26
 - [Ocean surface wave advanced parameters from the SWIM instrument on board CFOSAT](https://essd.copernicus.org/preprints/essd-2026-928/essd-2026-928.pdf) · 2026-11-26
-- [Assessing SWOT performance to measure waves and sea level variability over Rangiroa atoll, French Polynesia](https://os.copernicus.org/articles/22/3811/2026/os-22-3811-2026.pdf) · 2026-11-25
