@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "year_from": 2025,
   "items": [
     {
@@ -31,10 +31,10 @@
           "link": "https://www.sciencedirect.com/science/article/pii/S0272771426006906/pdf"
         },
         {
-          "title": "Estimating Vertical Ocean Velocity from Horizontal Currents: Linear and Depth-Conditional Neural-Network Approaches on a High-Resolution Regional Ocean Model",
+          "title": "Numerical simulation of present and possible future ocean acidification states in the western Seto Inland Sea, Japan",
           "date": "2026-11-05",
           "venue": "",
-          "link": "https://arxiv.org/pdf/2611.07969"
+          "link": "https://www.sciencedirect.com/science/article/pii/S235248552600873X/pdf"
         }
       ]
     },
@@ -223,6 +223,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Learning ocean-wave uncertainty from model disagreement",
+          "date": "2026-12-05",
+          "venue": "",
+          "link": "https://eartharxiv.org/repository/object/16513/download/28533/"
+        },
+        {
           "title": "Scale\u2011Aware and Hybrid Wind Models for Extreme Ocean Wave Modelling",
           "date": "2026-12-04",
           "venue": "",
@@ -235,22 +241,16 @@
           "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
         },
         {
+          "title": "A KC-dependent framework for heave modelling of a semi-submersible floating wind turbine with thick heave plates",
+          "date": "2026-11-28",
+          "venue": "",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0029801826053953/pdf"
+        },
+        {
           "title": "Physics-embedded neural spectral wave model",
           "date": "2026-11-27",
           "venue": "",
           "link": "https://doi.org/10.1126/sciadv.aei3813"
-        },
-        {
-          "title": "Deep-learning prediction of high-frequency sea-level oscillations in the Adriatic Sea",
-          "date": "2026-11-26",
-          "venue": "",
-          "link": "https://nhess.copernicus.org/articles/26/6177/2026/nhess-26-6177-2026.pdf"
-        },
-        {
-          "title": "Ocean surface wave advanced parameters from the SWIM instrument on board CFOSAT",
-          "date": "2026-11-26",
-          "venue": "",
-          "link": "https://essd.copernicus.org/preprints/essd-2026-928/essd-2026-928.pdf"
         }
       ]
     }

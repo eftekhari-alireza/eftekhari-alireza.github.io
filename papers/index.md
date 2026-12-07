@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-06** · Showing results since **2025**_
+_Last update: **2026-12-07** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -13,7 +13,7 @@ _Last update: **2026-12-06** · Showing results since **2025**_
 - [An entropy-stable splitting strategy for a hyperbolic dispersive shallow-water model on unstructured meshes](https://arxiv.org/pdf/2611.18166) · 2026-11-13
 - [Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1817735/pdf) · 2026-11-10
 - [Role of submesoscale processes in saltwater transport in the Baltic Sea: results from a high-resolution modelling study](https://www.sciencedirect.com/science/article/pii/S0272771426006906/pdf) · 2026-11-07
-- [Estimating Vertical Ocean Velocity from Horizontal Currents: Linear and Depth-Conditional Neural-Network Approaches on a High-Resolution Regional Ocean Model](https://arxiv.org/pdf/2611.07969) · 2026-11-05
+- [Numerical simulation of present and possible future ocean acidification states in the western Seto Inland Sea, Japan](https://www.sciencedirect.com/science/article/pii/S235248552600873X/pdf) · 2026-11-05
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) ROMS
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -69,8 +69,8 @@ _Last update: **2026-12-06** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Learning ocean-wave uncertainty from model disagreement](https://eartharxiv.org/repository/object/16513/download/28533/) · 2026-12-05
 - [Scale‑Aware and Hybrid Wind Models for Extreme Ocean Wave Modelling](https://www.researchsquare.com/article/rs-11965076/v1.pdf?c=1796379354000) · 2026-12-04
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
+- [A KC-dependent framework for heave modelling of a semi-submersible floating wind turbine with thick heave plates](https://www.sciencedirect.com/science/article/pii/S0029801826053953/pdf) · 2026-11-28
 - [Physics-embedded neural spectral wave model](https://doi.org/10.1126/sciadv.aei3813) · 2026-11-27
-- [Deep-learning prediction of high-frequency sea-level oscillations in the Adriatic Sea](https://nhess.copernicus.org/articles/26/6177/2026/nhess-26-6177-2026.pdf) · 2026-11-26
-- [Ocean surface wave advanced parameters from the SWIM instrument on board CFOSAT](https://essd.copernicus.org/preprints/essd-2026-928/essd-2026-928.pdf) · 2026-11-26
