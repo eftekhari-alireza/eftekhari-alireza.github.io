@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "year_from": 2025,
   "items": [
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) CROCO",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "SWEET \u2013 Shallow Water Equation Environment for Tests v1.0",
+          "date": "2026-12-07",
+          "venue": "",
+          "link": "https://gmd.copernicus.org/articles/19/11563/2026/gmd-19-11563-2026.pdf"
+        },
         {
           "title": "A Regional Subseasonal-to-Seasonal (S2S) Ocean-Atmosphere Forecast System for Peru and Ecuador",
           "date": "2026-11-18",
@@ -29,12 +35,6 @@
           "date": "2026-11-07",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S0272771426006906/pdf"
-        },
-        {
-          "title": "Numerical simulation of present and possible future ocean acidification states in the western Seto Inland Sea, Japan",
-          "date": "2026-11-05",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S235248552600873X/pdf"
         }
       ]
     },
@@ -42,6 +42,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) ROMS",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Multi-stage Response of Estuarine Carbonate Chemistry to a Tropical Cyclone",
+          "date": "2026-12-07",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11876259/v1.pdf?c=1796642583000"
+        },
         {
           "title": "Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise",
           "date": "2026-12-04",
@@ -65,12 +71,6 @@
           "date": "2026-12-02",
           "venue": "",
           "link": "https://www.sciopen.com/local/article_pdf/10.26599/OCEAN.2026.9470028.pdf"
-        },
-        {
-          "title": "Preliminary Assessment of the Dermo-Cosmetic Potential of Native and Invasive Adriatic Macroalgae: Antioxidative Activity, DTNB-Reactive Thiol Content and Antimicrobial Activity",
-          "date": "2026-12-02",
-          "venue": "",
-          "link": "https://www.mdpi.com/2077-1312/14/23/2310/pdf"
         }
       ]
     },
@@ -142,7 +142,7 @@
           "title": "Numerical Modeling of Sedimentation Rates in the Semi-Enclosed Waters of Koarmatim Dock Basin, Surabaya",
           "date": "2026-12-01",
           "venue": "",
-          "link": "https://journal.itk.ac.id/index.php/ismatech/article/view/8482409"
+          "link": "https://journal.itk.ac.id/index.php/ismatech/article/download/8482409/1159"
         }
       ]
     },

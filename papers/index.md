@@ -3,27 +3,27 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-07** · Showing results since **2025**_
+_Last update: **2026-12-08** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [SWEET – Shallow Water Equation Environment for Tests v1.0](https://gmd.copernicus.org/articles/19/11563/2026/gmd-19-11563-2026.pdf) · 2026-12-07
 - [A Regional Subseasonal-to-Seasonal (S2S) Ocean-Atmosphere Forecast System for Peru and Ecuador](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3371/egusphere-2026-3371.pdf) · 2026-11-18
 - [An entropy-stable splitting strategy for a hyperbolic dispersive shallow-water model on unstructured meshes](https://arxiv.org/pdf/2611.18166) · 2026-11-13
 - [Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1817735/pdf) · 2026-11-10
 - [Role of submesoscale processes in saltwater transport in the Baltic Sea: results from a high-resolution modelling study](https://www.sciencedirect.com/science/article/pii/S0272771426006906/pdf) · 2026-11-07
-- [Numerical simulation of present and possible future ocean acidification states in the western Seto Inland Sea, Japan](https://www.sciencedirect.com/science/article/pii/S235248552600873X/pdf) · 2026-11-05
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) ROMS
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Multi-stage Response of Estuarine Carbonate Chemistry to a Tropical Cyclone](https://www.researchsquare.com/article/rs-11876259/v1.pdf?c=1796642583000) · 2026-12-07
 - [Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise](https://www.science.org/doi/pdf/10.1126/sciadv.aee1203?download=true) · 2026-12-04
 - [Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland](https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf) · 2026-12-03
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Comparison between near-inertial oscillations and near-inertial internal waves induced by a cyclone passage in the deep ocean](https://www.sciopen.com/local/article_pdf/10.26599/OCEAN.2026.9470028.pdf) · 2026-12-02
-- [Preliminary Assessment of the Dermo-Cosmetic Potential of Native and Invasive Adriatic Macroalgae: Antioxidative Activity, DTNB-Reactive Thiol Content and Antimicrobial Activity](https://www.mdpi.com/2077-1312/14/23/2310/pdf) · 2026-12-02
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -43,7 +43,7 @@ _Last update: **2026-12-07** · Showing results since **2025**_
 - [Influence of trial dredged-trough geometry on the siltation performance of a sacrificial sediment buffer at a coastal seawater intake](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2014655/pdf) · 2026-12-03
 - [Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality](https://www.researchsquare.com/article/rs-11846555/latest.pdf) · 2026-12-02
 - [Seasonal Variations in Wave Energy and Associated Longshore Sediment Transport Dynamics along the Andhra Pradesh Coast, India](https://www.researchsquare.com/article/rs-11684610/latest.pdf) · 2026-12-02
-- [Numerical Modeling of Sedimentation Rates in the Semi-Enclosed Waters of Koarmatim Dock Basin, Surabaya](https://journal.itk.ac.id/index.php/ismatech/article/view/8482409) · 2026-12-01
+- [Numerical Modeling of Sedimentation Rates in the Semi-Enclosed Waters of Koarmatim Dock Basin, Surabaya](https://journal.itk.ac.id/index.php/ismatech/article/download/8482409/1159) · 2026-12-01
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 3"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
