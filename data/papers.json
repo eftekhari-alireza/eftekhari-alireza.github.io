@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "year_from": 2025,
   "items": [
     {
@@ -49,6 +49,12 @@
           "link": "https://www.researchsquare.com/article/rs-11876259/v1.pdf?c=1796642583000"
         },
         {
+          "title": "A Numerical Study of Seasonal Variability of pCO 2 in the Pearl River Estuary and the adjacent Northern South China Sea Using an Unstructured Grid Model",
+          "date": "2026-12-07",
+          "venue": "",
+          "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7228/egusphere-2026-7228.pdf"
+        },
+        {
           "title": "Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise",
           "date": "2026-12-04",
           "venue": "",
@@ -65,12 +71,6 @@
           "date": "2026-12-03",
           "venue": "",
           "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
-        },
-        {
-          "title": "Comparison between near-inertial oscillations and near-inertial internal waves induced by a cyclone passage in the deep ocean",
-          "date": "2026-12-02",
-          "venue": "",
-          "link": "https://www.sciopen.com/local/article_pdf/10.26599/OCEAN.2026.9470028.pdf"
         }
       ]
     },
@@ -83,6 +83,12 @@
           "date": "2027-01-01",
           "venue": "",
           "link": "https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf"
+        },
+        {
+          "title": "Direct Observation of Meron Textures in Oceanic Mesoscale Eddies",
+          "date": "2026-12-05",
+          "venue": "",
+          "link": "https://www.mdpi.com/2077-1312/14/23/2357/pdf"
         },
         {
           "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
@@ -101,12 +107,6 @@
           "date": "2026-11-30",
           "venue": "",
           "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026WR043609"
-        },
-        {
-          "title": "Contrasting biodiversity patterns across trophic levels in two Svalbard fjords: effects of Atlantic influence and physical isolation",
-          "date": "2026-11-24",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-11349070/latest.pdf"
         }
       ]
     },
@@ -223,6 +223,18 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Neural network emulation of the significant wave height climate driven by WRF-downscaled CMIP6 winds on the Brazilian Equatorial Margin",
+          "date": "2026-12-08",
+          "venue": "",
+          "link": "https://www.researchsquare.com/article/rs-11863100/v1.pdf"
+        },
+        {
+          "title": "Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model",
+          "date": "2026-12-06",
+          "venue": "",
+          "link": "https://arxiv.org/pdf/2612.09523"
+        },
+        {
           "title": "Learning ocean-wave uncertainty from model disagreement",
           "date": "2026-12-05",
           "venue": "",
@@ -239,18 +251,6 @@
           "date": "2026-12-03",
           "venue": "",
           "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
-        },
-        {
-          "title": "A KC-dependent framework for heave modelling of a semi-submersible floating wind turbine with thick heave plates",
-          "date": "2026-11-28",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0029801826053953/pdf"
-        },
-        {
-          "title": "Physics-embedded neural spectral wave model",
-          "date": "2026-11-27",
-          "venue": "",
-          "link": "https://doi.org/10.1126/sciadv.aei3813"
         }
       ]
     }
