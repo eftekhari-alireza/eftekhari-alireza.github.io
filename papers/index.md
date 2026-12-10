@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-09** · Showing results since **2025**_
+_Last update: **2026-12-10** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -39,11 +39,11 @@ _Last update: **2026-12-09** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Comparative Effectiveness of Tripod, Tetrapod, Pentapod, and Hexapod Armor Units as Wave Energy Dissipators Based on Hudson Stability Analysis and MIKE 21 Wave Modeling](https://proceedings.unikom.ac.id/index.php/isceer/article/download/1025/925) · 2026-12-08
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Influence of trial dredged-trough geometry on the siltation performance of a sacrificial sediment buffer at a coastal seawater intake](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2014655/pdf) · 2026-12-03
 - [Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality](https://www.researchsquare.com/article/rs-11846555/latest.pdf) · 2026-12-02
 - [Seasonal Variations in Wave Energy and Associated Longshore Sediment Transport Dynamics along the Andhra Pradesh Coast, India](https://www.researchsquare.com/article/rs-11684610/latest.pdf) · 2026-12-02
-- [Numerical Modeling of Sedimentation Rates in the Semi-Enclosed Waters of Koarmatim Dock Basin, Surabaya](https://journal.itk.ac.id/index.php/ismatech/article/download/8482409/1159) · 2026-12-01
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 3"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -52,8 +52,8 @@ _Last update: **2026-12-09** · Showing results since **2025**_
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality](https://www.researchsquare.com/article/rs-11846555/latest.pdf) · 2026-12-02
 - [A Model-Based Decision Analysis for Aquaculture Site Selection in Fjords](https://eu-opensci.org/index.php/aqua/article/download/70799/15214) · 2026-11-19
+- [From Tributary Sources to Accumulation Hotspots: Integrated Hydrodynamic–Lagrangian Modelling and Multi-Scenario Analysis of Driftwood Transport in Lake Como](https://www.mdpi.com/2073-4441/18/22/2802/pdf) · 2026-11-10
 - [Investigating the wind–wave interaction on mean wind and turbulence structure using COAWST with WRF-LES during a storm event](https://wes.copernicus.org/articles/11/4077/2026/wes-11-4077-2026.pdf) · 2026-11-03
-- [Spatiotemporal dynamics of hydrodynamics and water quality in Liaodong Bay under seasonal ice cover: A coupled 3D modeling and WQI assessment](https://www.sciencedirect.com/science/article/pii/S1385110126000882/pdf) · 2026-10-13
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Delft3D"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -69,8 +69,8 @@ _Last update: **2026-12-09** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Wave field reconstruction and forecasting based on sparse buoy data using machine learning techniques](https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf) · 2026-12-08
 - [Neural network emulation of the significant wave height climate driven by WRF-downscaled CMIP6 winds on the Brazilian Equatorial Margin](https://www.researchsquare.com/article/rs-11863100/v1.pdf) · 2026-12-08
 - [Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model](https://arxiv.org/pdf/2612.09523) · 2026-12-06
 - [Learning ocean-wave uncertainty from model disagreement](https://eartharxiv.org/repository/object/16513/download/28533/) · 2026-12-05
 - [Scale‑Aware and Hybrid Wind Models for Extreme Ocean Wave Modelling](https://www.researchsquare.com/article/rs-11965076/v1.pdf?c=1796379354000) · 2026-12-04
-- [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
