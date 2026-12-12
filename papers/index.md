@@ -19,21 +19,21 @@ _Last update: **2026-12-12** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Reaction-transport modelling of biogenic methane cycling beneath the Greenland Ice Sheet](https://doi.org/10.5194/tc-20-7495-2026) · 2026-12-11
 - [Tidal River Wetland Response to Holocene Sea Level, Climate, and Land-Use Change on the Mattaponi and Pamunkey Rivers, Virginia](https://link.springer.com/content/pdf/10.1007/s12237-026-01819-x.pdf) · 2026-12-09
 - [Multi-stage Response of Estuarine Carbonate Chemistry to a Tropical Cyclone](https://www.researchsquare.com/article/rs-11876259/v1.pdf?c=1796642583000) · 2026-12-07
 - [A Numerical Study of Seasonal Variability of pCO 2 in the Pearl River Estuary and the adjacent Northern South China Sea Using an Unstructured Grid Model](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7228/egusphere-2026-7228.pdf) · 2026-12-07
 - [Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise](https://www.science.org/doi/pdf/10.1126/sciadv.aee1203?download=true) · 2026-12-04
-- [Recent advances in aeroelastic wind energy harvesting: Evolution from simple to hybrid designs](https://www.sciencedirect.com/science/article/pii/S259012302605557X/pdf) · 2026-12-04
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
 - [Hydrodynamic performance analysis of horizontal-axis hydraulic turbines in a compact tandem arrangement](https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf) · 2027-01-01
+- [Assessing micro-power marine energy harvesting and synergistic spatial planning in weak hydrodynamic environments: a case study of Daya Bay, China](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1836951/pdf) · 2026-12-07
 - [Direct Observation of Meron Textures in Oceanic Mesoscale Eddies](https://www.mdpi.com/2077-1312/14/23/2357/pdf) · 2026-12-05
 - [Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland](https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf) · 2026-12-03
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
-- [Land–Sea Coupled Modeling of Coastal Algal Blooms Integrating Remote Sensing Observations](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026WR043609) · 2026-11-30
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 21"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -69,8 +69,8 @@ _Last update: **2026-12-12** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [An exploration of the influence of near-inertial currents on surface waves in idealized simulations](https://essopenarchive.org/doi/pdf/10.22541/essoar.15013750/v1) · 2026-12-10
+- [Effects of direct rainfall and wave dispersion on compound coastal flooding](https://www.sciencedirect.com/science/article/pii/S0141118726004529/pdf) · 2026-12-10
 - [Wave field reconstruction and forecasting based on sparse buoy data using machine learning techniques](https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf) · 2026-12-08
 - [Neural network emulation of the significant wave height climate driven by WRF-downscaled CMIP6 winds on the Brazilian Equatorial Margin](https://www.researchsquare.com/article/rs-11863100/v1.pdf) · 2026-12-08
 - [Energy conservation and wave-decay transfers in an Eulerian-Doppler wave-current model](https://arxiv.org/pdf/2612.09523) · 2026-12-06
-- [Learning ocean-wave uncertainty from model disagreement](https://eartharxiv.org/repository/object/16513/download/28533/) · 2026-12-05
-- [Scale‑Aware and Hybrid Wind Models for Extreme Ocean Wave Modelling](https://www.researchsquare.com/article/rs-11965076/v1.pdf?c=1796379354000) · 2026-12-04
