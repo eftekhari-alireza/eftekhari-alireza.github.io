@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-10** · Showing results since **2025**_
+_Last update: **2026-12-12** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -19,11 +19,11 @@ _Last update: **2026-12-10** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Tidal River Wetland Response to Holocene Sea Level, Climate, and Land-Use Change on the Mattaponi and Pamunkey Rivers, Virginia](https://link.springer.com/content/pdf/10.1007/s12237-026-01819-x.pdf) · 2026-12-09
 - [Multi-stage Response of Estuarine Carbonate Chemistry to a Tropical Cyclone](https://www.researchsquare.com/article/rs-11876259/v1.pdf?c=1796642583000) · 2026-12-07
 - [A Numerical Study of Seasonal Variability of pCO 2 in the Pearl River Estuary and the adjacent Northern South China Sea Using an Unstructured Grid Model](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7228/egusphere-2026-7228.pdf) · 2026-12-07
 - [Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise](https://www.science.org/doi/pdf/10.1126/sciadv.aee1203?download=true) · 2026-12-04
-- [Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland](https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf) · 2026-12-03
-- [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
+- [Recent advances in aeroelastic wind energy harvesting: Evolution from simple to hybrid designs](https://www.sciencedirect.com/science/article/pii/S259012302605557X/pdf) · 2026-12-04
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -59,11 +59,11 @@ _Last update: **2026-12-10** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Coastal mixing controls flushing in a well-mixed estuary](https://www.sciencedirect.com/science/article/pii/S0272771426007675/pdf) · 2026-12-09
 - [Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise](https://www.science.org/doi/pdf/10.1126/sciadv.aee1203?download=true) · 2026-12-04
 - [An artificial intelligence enhanced conceptual framework for integrated flood erosion and hydrogeomorphic modelling](https://link.springer.com/content/pdf/10.1007/s44288-026-00860-4.pdf) · 2026-12-04
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality](https://www.researchsquare.com/article/rs-11846555/latest.pdf) · 2026-12-02
-- [Seasonal Variations in Wave Energy and Associated Longshore Sediment Transport Dynamics along the Andhra Pradesh Coast, India](https://www.researchsquare.com/article/rs-11684610/latest.pdf) · 2026-12-02
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Wavewatch"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
