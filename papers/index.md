@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-13** · Showing results since **2025**_
+_Last update: **2026-12-15** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -21,9 +21,9 @@ _Last update: **2026-12-13** · Showing results since **2025**_
 **Recent items (OpenAlex):**
 - [THE SESAME PROJECT : AN OVERVIEW AND MAIN RESULTS](https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4OTUzMA==&mode=download&category=13WCEE) · 2026-12-11
 - [Mitigating Thermally Induced Instability in Seamless Flatness Meters: Refined Finite Element Modelling and Multi-Objective Optimisation of Assembly Interference](https://www.mdpi.com/2075-4701/16/12/1376/pdf) · 2026-12-11
+- [SEISMIC RISK ASSESSMENT OF LISBON METROPOLITAN AREA UNDER A RECURRENCE OF THE 1755 EARTHQUAKE WITH TSUNAMI INUNDATION](https://proceedings-wcee.org/downloadFile/15WCEE/?file=LTMwMDMxMjU4Ng==&mode=download&category=15WCEE) · 2026-12-11
 - [NUMERICAL STUDY OF STRUCTURE-SOIL-GROUP PILE FOUNDATIONS USING AN EFFECTIVE STRESS BASED LIQUEFACTION ANALYSIS METHOD](https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4NjEzMg==&mode=download&category=13WCEE) · 2026-12-11
-- [Tidal River Wetland Response to Holocene Sea Level, Climate, and Land-Use Change on the Mattaponi and Pamunkey Rivers, Virginia](https://link.springer.com/content/pdf/10.1007/s12237-026-01819-x.pdf) · 2026-12-09
-- [Multi-stage Response of Estuarine Carbonate Chemistry to a Tropical Cyclone](https://www.researchsquare.com/article/rs-11876259/v1.pdf?c=1796642583000) · 2026-12-07
+- [DISTRIBUTION OF PEAK HORIZONTAL FLOOR ACCELERATION FOR ESTIMATING NONSTRUCTURAL ELEMENT VULNERABILITY](https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4OTIzMw==&mode=download&category=13WCEE) · 2026-12-11
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
