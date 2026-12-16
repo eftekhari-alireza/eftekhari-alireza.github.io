@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "year_from": 2025,
   "items": [
     {
@@ -43,6 +43,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "CoastCast: An AI Surrogate for Coastal Storm Surge and Water Level Prediction",
+          "date": "2026-12-12",
+          "venue": "",
+          "link": "https://arxiv.org/pdf/2612.19817"
+        },
+        {
           "title": "THE SESAME PROJECT : AN OVERVIEW AND MAIN RESULTS",
           "date": "2026-12-11",
           "venue": "",
@@ -65,12 +71,6 @@
           "date": "2026-12-11",
           "venue": "",
           "link": "https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4NjEzMg==&mode=download&category=13WCEE"
-        },
-        {
-          "title": "DISTRIBUTION OF PEAK HORIZONTAL FLOOR ACCELERATION FOR ESTIMATING NONSTRUCTURAL ELEMENT VULNERABILITY",
-          "date": "2026-12-11",
-          "venue": "",
-          "link": "https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4OTIzMw==&mode=download&category=13WCEE"
         }
       ]
     },
@@ -115,6 +115,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Directional Wave Transformation for Determining Nearshore Wave Conditions at Nipah-Nipah Beach, Penajam Paser Utara",
+          "date": "2026-12-14",
+          "venue": "",
+          "link": "https://journal.itk.ac.id/index.php/ismatech/article/download/8482446/1165"
+        },
+        {
           "title": "Physics-Informed LSTM Surrogate for Sustainable Management and Rapid Prediction of Salt-Wedge Intrusion in the Neretva River Estuary (Croatia) Under Climate Change",
           "date": "2026-12-11",
           "venue": "",
@@ -137,12 +143,6 @@
           "date": "2026-12-03",
           "venue": "",
           "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2014655/pdf"
-        },
-        {
-          "title": "Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality",
-          "date": "2026-12-02",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-11846555/latest.pdf"
         }
       ]
     },
@@ -187,6 +187,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Reservoir sedimentation and its implications on storage capacity and socio-economic development in Sub-Saharan Africa: A systematic review",
+          "date": "2026-12-12",
+          "venue": "",
+          "link": "https://www.sciencedirect.com/science/article/pii/S1998956326006361/pdf"
+        },
+        {
           "title": "A storm surge hindcast driven by higher-resolution atmospheric forcing in the Mediterranean Sea",
           "date": "2026-12-12",
           "venue": "",
@@ -209,12 +215,6 @@
           "date": "2026-12-09",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S0272771426007675/pdf"
-        },
-        {
-          "title": "Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise",
-          "date": "2026-12-04",
-          "venue": "",
-          "link": "https://www.science.org/doi/pdf/10.1126/sciadv.aee1203?download=true"
         }
       ]
     },
@@ -222,6 +222,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
+          "date": "2026-12-14",
+          "venue": "",
+          "link": "https://www.nature.com/articles/s41597-026-09045-7_reference.pdf"
+        },
         {
           "title": "Energy-load trade-off in a 15 MW semi-submersible floating wind turbine integrated with oscillating water columns: A fully coupled nonlinear aero\u2013hydro\u2013thermo\u2013mooring study",
           "date": "2026-12-12",
@@ -245,12 +251,6 @@
           "date": "2026-12-08",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf"
-        },
-        {
-          "title": "Neural network emulation of the significant wave height climate driven by WRF-downscaled CMIP6 winds on the Brazilian Equatorial Margin",
-          "date": "2026-12-08",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-11863100/v1.pdf"
         }
       ]
     }
