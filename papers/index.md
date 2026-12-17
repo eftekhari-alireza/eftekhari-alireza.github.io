@@ -3,27 +3,27 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-16** · Showing results since **2025**_
+_Last update: **2026-12-17** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves](https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519) · 2026-12-16
+- [Wave propagation over a submerged bar: laboratory experiments and CROCO-NBQ model configuration](https://zenodo.org/records/25243864/files/Beji_bar_1993_CROCO.pdf) · 2026-12-15
 - [A Lagrangian particle modelling framework for aquaculture health and environmental management in Southern Chile](https://eartharxiv.org/repository/object/16680/download/28802/) · 2026-12-14
 - [SWEET – Shallow Water Equation Environment for Tests v1.0](https://gmd.copernicus.org/articles/19/11563/2026/gmd-19-11563-2026.pdf) · 2026-12-07
-- [A Regional Subseasonal-to-Seasonal (S2S) Ocean-Atmosphere Forecast System for Peru and Ecuador](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3371/egusphere-2026-3371.pdf) · 2026-11-18
-- [An entropy-stable splitting strategy for a hyperbolic dispersive shallow-water model on unstructured meshes](https://arxiv.org/pdf/2611.18166) · 2026-11-13
-- [Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1817735/pdf) · 2026-11-10
+- [Contrasting Submesoscale Energy Pathways Within and Below the Surface Mixed Layer Over Archipelagic Topography in the Central South China Sea](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024661) · 2026-12-01
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) ROMS
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves](https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519) · 2026-12-16
 - [Regional Pathways and Vertical Salinity Variance of the Amazon River Plume](https://link.springer.com/content/pdf/10.1007/s10236-026-01884-7.pdf) · 2026-12-15
 - [Hydrodynamic characteristics and source–receptor response coefficients for quantitative terrigenous pollutant apportionment in Lianyungang coastal waters](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000842/pdf) · 2026-12-14
 - [CoastCast: An AI Surrogate for Coastal Storm Surge and Water Level Prediction](https://arxiv.org/pdf/2612.19817) · 2026-12-12
 - [THE SESAME PROJECT : AN OVERVIEW AND MAIN RESULTS](https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4OTUzMA==&mode=download&category=13WCEE) · 2026-12-11
-- [Mitigating Thermally Induced Instability in Seamless Flatness Meters: Refined Finite Element Modelling and Multi-Objective Optimisation of Assembly Interference](https://www.mdpi.com/2075-4701/16/12/1376/pdf) · 2026-12-11
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -69,8 +69,8 @@ _Last update: **2026-12-16** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [A coupled atmosphere-ocean model of the Great Barrier Reef: ACCESS-EMS-GBR v1.0](https://doi.org/10.5194/gmd-19-11969-2026) · 2026-12-16
 - [A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast](https://www.nature.com/articles/s41597-026-09045-7_reference.pdf) · 2026-12-14
 - [Energy-load trade-off in a 15 MW semi-submersible floating wind turbine integrated with oscillating water columns: A fully coupled nonlinear aero–hydro–thermo–mooring study](https://www.sciencedirect.com/science/article/pii/S0029801826055253/pdf) · 2026-12-12
 - [An exploration of the influence of near-inertial currents on surface waves in idealized simulations](https://essopenarchive.org/doi/pdf/10.22541/essoar.15013750/v1) · 2026-12-10
 - [Effects of direct rainfall and wave dispersion on compound coastal flooding](https://www.sciencedirect.com/science/article/pii/S0141118726004529/pdf) · 2026-12-10
-- [Wave field reconstruction and forecasting based on sparse buoy data using machine learning techniques](https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf) · 2026-12-08

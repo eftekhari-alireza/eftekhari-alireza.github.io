@@ -1,11 +1,23 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "year_from": 2025,
   "items": [
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) CROCO",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519"
+        },
+        {
+          "title": "Wave propagation over a submerged bar: laboratory experiments and CROCO-NBQ model configuration",
+          "date": "2026-12-15",
+          "venue": "",
+          "link": "https://zenodo.org/records/25243864/files/Beji_bar_1993_CROCO.pdf"
+        },
         {
           "title": "A Lagrangian particle modelling framework for aquaculture health and environmental management in Southern Chile",
           "date": "2026-12-14",
@@ -19,22 +31,10 @@
           "link": "https://gmd.copernicus.org/articles/19/11563/2026/gmd-19-11563-2026.pdf"
         },
         {
-          "title": "A Regional Subseasonal-to-Seasonal (S2S) Ocean-Atmosphere Forecast System for Peru and Ecuador",
-          "date": "2026-11-18",
+          "title": "Contrasting Submesoscale Energy Pathways Within and Below the Surface Mixed Layer Over Archipelagic Topography in the Central South China Sea",
+          "date": "2026-12-01",
           "venue": "",
-          "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3371/egusphere-2026-3371.pdf"
-        },
-        {
-          "title": "An entropy-stable splitting strategy for a hyperbolic dispersive shallow-water model on unstructured meshes",
-          "date": "2026-11-13",
-          "venue": "",
-          "link": "https://arxiv.org/pdf/2611.18166"
-        },
-        {
-          "title": "Wave-current interactions in the northwest Atlantic Ocean during Hurricane Arthur",
-          "date": "2026-11-10",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1817735/pdf"
+          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024661"
         }
       ]
     },
@@ -42,6 +42,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) ROMS",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519"
+        },
         {
           "title": "Regional Pathways and Vertical Salinity Variance of the Amazon River Plume",
           "date": "2026-12-15",
@@ -65,12 +71,6 @@
           "date": "2026-12-11",
           "venue": "",
           "link": "https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4OTUzMA==&mode=download&category=13WCEE"
-        },
-        {
-          "title": "Mitigating Thermally Induced Instability in Seamless Flatness Meters: Refined Finite Element Modelling and Multi-Objective Optimisation of Assembly Interference",
-          "date": "2026-12-11",
-          "venue": "",
-          "link": "https://www.mdpi.com/2075-4701/16/12/1376/pdf"
         }
       ]
     },
@@ -223,6 +223,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "A coupled atmosphere-ocean model of the Great Barrier Reef: ACCESS-EMS-GBR v1.0",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://doi.org/10.5194/gmd-19-11969-2026"
+        },
+        {
           "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
           "date": "2026-12-14",
           "venue": "",
@@ -245,12 +251,6 @@
           "date": "2026-12-10",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S0141118726004529/pdf"
-        },
-        {
-          "title": "Wave field reconstruction and forecasting based on sparse buoy data using machine learning techniques",
-          "date": "2026-12-08",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf"
         }
       ]
     }
