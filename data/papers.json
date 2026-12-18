@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "year_from": 2025,
   "items": [
     {
@@ -43,10 +43,22 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Tools to steer breakwater predictive maintenance",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1998301/pdf"
+        },
+        {
           "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
           "date": "2026-12-16",
           "venue": "",
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519"
+        },
+        {
+          "title": "Beregning av hydrodynamisk vannkontakt og nettverksanalyse \u2014 Resultater fra biosikkerhetsprosjektet OptiLok",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://hdl.handle.net/11250/5613150"
         },
         {
           "title": "Regional Pathways and Vertical Salinity Variance of the Amazon River Plume",
@@ -59,18 +71,6 @@
           "date": "2026-12-14",
           "venue": "",
           "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000842/pdf"
-        },
-        {
-          "title": "CoastCast: An AI Surrogate for Coastal Storm Surge and Water Level Prediction",
-          "date": "2026-12-12",
-          "venue": "",
-          "link": "https://arxiv.org/pdf/2612.19817"
-        },
-        {
-          "title": "THE SESAME PROJECT : AN OVERVIEW AND MAIN RESULTS",
-          "date": "2026-12-11",
-          "venue": "",
-          "link": "https://proceedings-wcee.org/downloadFile/13WCEE/?file=LTMwMDI4OTUzMA==&mode=download&category=13WCEE"
         }
       ]
     },
@@ -83,6 +83,12 @@
           "date": "2027-01-01",
           "venue": "",
           "link": "https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf"
+        },
+        {
+          "title": "Beregning av hydrodynamisk vannkontakt og nettverksanalyse \u2014 Resultater fra biosikkerhetsprosjektet OptiLok",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://hdl.handle.net/11250/5613150"
         },
         {
           "title": "Hydrodynamic characteristics and source\u2013receptor response coefficients for quantitative terrigenous pollutant apportionment in Lianyungang coastal waters",
@@ -101,12 +107,6 @@
           "date": "2026-12-05",
           "venue": "",
           "link": "https://www.mdpi.com/2077-1312/14/23/2357/pdf"
-        },
-        {
-          "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
-          "date": "2026-12-03",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006837/pdf"
         }
       ]
     },
@@ -114,6 +114,18 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 21\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://doi.org/10.26881/oahs-2026.1.29"
+        },
+        {
+          "title": "Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://doi.org/10.3389/fmars.2026.2039374"
+        },
         {
           "title": "Simulated Tidal Current Patterns in Palu Bay Using the SMS RMA2 Model",
           "date": "2026-12-15",
@@ -131,18 +143,6 @@
           "date": "2026-12-14",
           "venue": "",
           "link": "https://zenodo.org/records/25203116/files/Truong_2026_03A_SaigonRiver_MIKE21FM_ECOLab_Preprint_EN.pdf"
-        },
-        {
-          "title": "Hydrodynamic characteristics and source\u2013receptor response coefficients for quantitative terrigenous pollutant apportionment in Lianyungang coastal waters",
-          "date": "2026-12-14",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000842/pdf"
-        },
-        {
-          "title": "Physics-Informed LSTM Surrogate for Sustainable Management and Rapid Prediction of Salt-Wedge Intrusion in the Neretva River Estuary (Croatia) Under Climate Change",
-          "date": "2026-12-11",
-          "venue": "",
-          "link": "https://www.mdpi.com/2071-1050/18/24/12715/pdf"
         }
       ]
     },
@@ -187,6 +187,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Integrating Marine renewable energy and hybrid coastal infrastructure for archipelagic climate adaptation in Indonesia",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://link.springer.com/content/pdf/10.1007/s44289-026-00197-3.pdf"
+        },
+        {
           "title": "An Integrated Approach for Cost-Effective Dredging of the Rabnabad Channel of Payra Port",
           "date": "2026-12-15",
           "venue": "",
@@ -209,12 +215,6 @@
           "date": "2026-12-11",
           "venue": "",
           "link": "https://proceedings-wcee.org/downloadFile/14WCEE/?file=LTMwMDI5MzM1MQ==&mode=download&category=14WCEE"
-        },
-        {
-          "title": "Physics-Informed LSTM Surrogate for Sustainable Management and Rapid Prediction of Salt-Wedge Intrusion in the Neretva River Estuary (Croatia) Under Climate Change",
-          "date": "2026-12-11",
-          "venue": "",
-          "link": "https://www.mdpi.com/2071-1050/18/24/12715/pdf"
         }
       ]
     },
@@ -222,12 +222,6 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
-        {
-          "title": "A coupled atmosphere-ocean model of the Great Barrier Reef: ACCESS-EMS-GBR v1.0",
-          "date": "2026-12-16",
-          "venue": "",
-          "link": "https://doi.org/10.5194/gmd-19-11969-2026"
-        },
         {
           "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
           "date": "2026-12-14",
@@ -251,6 +245,12 @@
           "date": "2026-12-10",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S0141118726004529/pdf"
+        },
+        {
+          "title": "Wave field reconstruction and forecasting based on sparse buoy data using machine learning techniques",
+          "date": "2026-12-08",
+          "venue": "",
+          "link": "https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf"
         }
       ]
     }
