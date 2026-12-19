@@ -1,11 +1,23 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "year_from": 2025,
   "items": [
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) CROCO",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Influence of river plumes and wave-driven resuspension on coastal suspended sediment along a contrasting coastline",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7989/egusphere-2026-7989.pdf"
+        },
+        {
+          "title": "Controls on current-induced wave modulation on the Yucatan Shelf",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
+        },
         {
           "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
           "date": "2026-12-16",
@@ -23,18 +35,6 @@
           "date": "2026-12-14",
           "venue": "",
           "link": "https://eartharxiv.org/repository/object/16680/download/28802/"
-        },
-        {
-          "title": "SWEET \u2013 Shallow Water Equation Environment for Tests v1.0",
-          "date": "2026-12-07",
-          "venue": "",
-          "link": "https://gmd.copernicus.org/articles/19/11563/2026/gmd-19-11563-2026.pdf"
-        },
-        {
-          "title": "Contrasting Submesoscale Energy Pathways Within and Below the Surface Mixed Layer Over Archipelagic Topography in the Central South China Sea",
-          "date": "2026-12-01",
-          "venue": "",
-          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024661"
         }
       ]
     },
@@ -49,28 +49,28 @@
           "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1998301/pdf"
         },
         {
+          "title": "Controls on current-induced wave modulation on the Yucatan Shelf",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
+        },
+        {
           "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
           "date": "2026-12-16",
           "venue": "",
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519"
         },
         {
+          "title": "Linear Sea Currents Driven by Wind: Parallel Computation on Graphics Processing Units",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://www.mdpi.com/2227-9717/14/24/4100/pdf"
+        },
+        {
           "title": "Beregning av hydrodynamisk vannkontakt og nettverksanalyse \u2014 Resultater fra biosikkerhetsprosjektet OptiLok",
           "date": "2026-12-16",
           "venue": "",
           "link": "https://hdl.handle.net/11250/5613150"
-        },
-        {
-          "title": "Regional Pathways and Vertical Salinity Variance of the Amazon River Plume",
-          "date": "2026-12-15",
-          "venue": "",
-          "link": "https://link.springer.com/content/pdf/10.1007/s10236-026-01884-7.pdf"
-        },
-        {
-          "title": "Hydrodynamic characteristics and source\u2013receptor response coefficients for quantitative terrigenous pollutant apportionment in Lianyungang coastal waters",
-          "date": "2026-12-14",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000842/pdf"
         }
       ]
     },
@@ -115,10 +115,22 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Conceptual assessment of potential changes in the Ural River channel resulting from a decline in the Caspian Sea level using numerical modeling",
+          "date": "2026-12-31",
+          "venue": "",
+          "link": "https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf"
+        },
+        {
           "title": "Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta",
           "date": "2026-12-17",
           "venue": "",
-          "link": "https://doi.org/10.26881/oahs-2026.1.29"
+          "link": "https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960"
+        },
+        {
+          "title": "Recent morphosedimentary changes in urban beaches of Ilh\u00e9us City, Northeast Brazil: A remote sensing and probabilistic approach",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf"
         },
         {
           "title": "Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure",
@@ -131,18 +143,6 @@
           "date": "2026-12-15",
           "venue": "",
           "link": "https://jurnal.ubt.ac.id/index.php/bejts/article/download/1288/712"
-        },
-        {
-          "title": "Directional Wave Transformation for Determining Nearshore Wave Conditions at Nipah-Nipah Beach, Penajam Paser Utara",
-          "date": "2026-12-14",
-          "venue": "",
-          "link": "https://journal.itk.ac.id/index.php/ismatech/article/download/8482446/1165"
-        },
-        {
-          "title": "Coupled 1D\u20132D Hydrodynamic, Advection\u2013Dispersion, and Biogeochemical Modeling of the Saigon River Using MIKE 21 FM and ECO Lab: Equifinality, Verification, and Carrying Capacity Analysis Under Circular 76/2017",
-          "date": "2026-12-14",
-          "venue": "",
-          "link": "https://zenodo.org/records/25203116/files/Truong_2026_03A_SaigonRiver_MIKE21FM_ECOLab_Preprint_EN.pdf"
         }
       ]
     },
@@ -187,6 +187,18 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960"
+        },
+        {
+          "title": "Recent morphosedimentary changes in urban beaches of Ilh\u00e9us City, Northeast Brazil: A remote sensing and probabilistic approach",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf"
+        },
+        {
           "title": "Integrating Marine renewable energy and hybrid coastal infrastructure for archipelagic climate adaptation in Indonesia",
           "date": "2026-12-17",
           "venue": "",
@@ -203,18 +215,6 @@
           "date": "2026-12-12",
           "venue": "",
           "link": "https://www.sciencedirect.com/science/article/pii/S1998956326006361/pdf"
-        },
-        {
-          "title": "A storm surge hindcast driven by higher-resolution atmospheric forcing in the Mediterranean Sea",
-          "date": "2026-12-12",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0141118726004633/pdf"
-        },
-        {
-          "title": "PREDICTION OF TSUNAMI PROPAGATION IN THE PEARL RIVER ESTUARY",
-          "date": "2026-12-11",
-          "venue": "",
-          "link": "https://proceedings-wcee.org/downloadFile/14WCEE/?file=LTMwMDI5MzM1MQ==&mode=download&category=14WCEE"
         }
       ]
     },
@@ -222,6 +222,18 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Recent morphosedimentary changes in urban beaches of Ilh\u00e9us City, Northeast Brazil: A remote sensing and probabilistic approach",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf"
+        },
+        {
+          "title": "Controls on current-induced wave modulation on the Yucatan Shelf",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
+        },
         {
           "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
           "date": "2026-12-14",
@@ -239,18 +251,6 @@
           "date": "2026-12-10",
           "venue": "",
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15013750/v1"
-        },
-        {
-          "title": "Effects of direct rainfall and wave dispersion on compound coastal flooding",
-          "date": "2026-12-10",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0141118726004529/pdf"
-        },
-        {
-          "title": "Wave field reconstruction and forecasting based on sparse buoy data using machine learning techniques",
-          "date": "2026-12-08",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0029801826057458/pdf"
         }
       ]
     }
