@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-19** · Showing results since **2025**_
+_Last update: **2026-12-20** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -19,21 +19,21 @@ _Last update: **2026-12-19** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [A Biophysical Model to Identify Potential Larval Retention Areas for Fenneropenaeus chinensis Following Stock Enhancement](https://www.mdpi.com/2079-7737/15/24/2397/pdf) · 2026-12-18
 - [Tools to steer breakwater predictive maintenance](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1998301/pdf) · 2026-12-17
 - [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
 - [Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves](https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519) · 2026-12-16
 - [Linear Sea Currents Driven by Wind: Parallel Computation on Graphics Processing Units](https://www.mdpi.com/2227-9717/14/24/4100/pdf) · 2026-12-16
-- [Beregning av hydrodynamisk vannkontakt og nettverksanalyse — Resultater fra biosikkerhetsprosjektet OptiLok](https://hdl.handle.net/11250/5613150) · 2026-12-16
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
 - [Hydrodynamic performance analysis of horizontal-axis hydraulic turbines in a compact tandem arrangement](https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf) · 2027-01-01
+- [Machine learning-derived surface turbulence kinetic energy flux parameterization for FVCOM–SWAVE under tropical cyclones](https://doi.org/10.1016/j.seares.2026.102786) · 2026-12-16
 - [Beregning av hydrodynamisk vannkontakt og nettverksanalyse — Resultater fra biosikkerhetsprosjektet OptiLok](https://hdl.handle.net/11250/5613150) · 2026-12-16
 - [Hydrodynamic characteristics and source–receptor response coefficients for quantitative terrigenous pollutant apportionment in Lianyungang coastal waters](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000842/pdf) · 2026-12-14
 - [Assessing micro-power marine energy harvesting and synergistic spatial planning in weak hydrodynamic environments: a case study of Daya Bay, China](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1836951/pdf) · 2026-12-07
-- [Direct Observation of Meron Textures in Oceanic Mesoscale Eddies](https://www.mdpi.com/2077-1312/14/23/2357/pdf) · 2026-12-05
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 21"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -42,7 +42,7 @@ _Last update: **2026-12-19** · Showing results since **2025**_
 - [Conceptual assessment of potential changes in the Ural River channel resulting from a decline in the Caspian Sea level using numerical modeling](https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf) · 2026-12-31
 - [Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta](https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960) · 2026-12-17
 - [Recent morphosedimentary changes in urban beaches of Ilhéus City, Northeast Brazil: A remote sensing and probabilistic approach](https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf) · 2026-12-17
-- [Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure](https://doi.org/10.3389/fmars.2026.2039374) · 2026-12-17
+- [Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf) · 2026-12-17
 - [Simulated Tidal Current Patterns in Palu Bay Using the SMS RMA2 Model](https://jurnal.ubt.ac.id/index.php/bejts/article/download/1288/712) · 2026-12-15
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 3"
@@ -70,7 +70,7 @@ _Last update: **2026-12-19** · Showing results since **2025**_
 
 **Recent items (OpenAlex):**
 - [Recent morphosedimentary changes in urban beaches of Ilhéus City, Northeast Brazil: A remote sensing and probabilistic approach](https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf) · 2026-12-17
+- [Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf) · 2026-12-17
 - [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
+- [Physics and AI-based modelling for floating photovoltaic systems: A Review](https://doi.org/10.1016/j.oceaneng.2026.130147) · 2026-12-16
 - [A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast](https://www.nature.com/articles/s41597-026-09045-7_reference.pdf) · 2026-12-14
-- [Energy-load trade-off in a 15 MW semi-submersible floating wind turbine integrated with oscillating water columns: A fully coupled nonlinear aero–hydro–thermo–mooring study](https://www.sciencedirect.com/science/article/pii/S0029801826055253/pdf) · 2026-12-12
-- [An exploration of the influence of near-inertial currents on surface waves in idealized simulations](https://essopenarchive.org/doi/pdf/10.22541/essoar.15013750/v1) · 2026-12-10

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "year_from": 2025,
   "items": [
     {
@@ -43,6 +43,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "A Biophysical Model to Identify Potential Larval Retention Areas for Fenneropenaeus chinensis Following Stock Enhancement",
+          "date": "2026-12-18",
+          "venue": "",
+          "link": "https://www.mdpi.com/2079-7737/15/24/2397/pdf"
+        },
+        {
           "title": "Tools to steer breakwater predictive maintenance",
           "date": "2026-12-17",
           "venue": "",
@@ -65,12 +71,6 @@
           "date": "2026-12-16",
           "venue": "",
           "link": "https://www.mdpi.com/2227-9717/14/24/4100/pdf"
-        },
-        {
-          "title": "Beregning av hydrodynamisk vannkontakt og nettverksanalyse \u2014 Resultater fra biosikkerhetsprosjektet OptiLok",
-          "date": "2026-12-16",
-          "venue": "",
-          "link": "https://hdl.handle.net/11250/5613150"
         }
       ]
     },
@@ -83,6 +83,12 @@
           "date": "2027-01-01",
           "venue": "",
           "link": "https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf"
+        },
+        {
+          "title": "Machine learning-derived surface turbulence kinetic energy flux parameterization for FVCOM\u2013SWAVE under tropical cyclones",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://doi.org/10.1016/j.seares.2026.102786"
         },
         {
           "title": "Beregning av hydrodynamisk vannkontakt og nettverksanalyse \u2014 Resultater fra biosikkerhetsprosjektet OptiLok",
@@ -101,12 +107,6 @@
           "date": "2026-12-07",
           "venue": "",
           "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1836951/pdf"
-        },
-        {
-          "title": "Direct Observation of Meron Textures in Oceanic Mesoscale Eddies",
-          "date": "2026-12-05",
-          "venue": "",
-          "link": "https://www.mdpi.com/2077-1312/14/23/2357/pdf"
         }
       ]
     },
@@ -136,7 +136,7 @@
           "title": "Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure",
           "date": "2026-12-17",
           "venue": "",
-          "link": "https://doi.org/10.3389/fmars.2026.2039374"
+          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf"
         },
         {
           "title": "Simulated Tidal Current Patterns in Palu Bay Using the SMS RMA2 Model",
@@ -229,28 +229,28 @@
           "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf"
         },
         {
+          "title": "Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure",
+          "date": "2026-12-17",
+          "venue": "",
+          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf"
+        },
+        {
           "title": "Controls on current-induced wave modulation on the Yucatan Shelf",
           "date": "2026-12-17",
           "venue": "",
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
         },
         {
+          "title": "Physics and AI-based modelling for floating photovoltaic systems: A Review",
+          "date": "2026-12-16",
+          "venue": "",
+          "link": "https://doi.org/10.1016/j.oceaneng.2026.130147"
+        },
+        {
           "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
           "date": "2026-12-14",
           "venue": "",
           "link": "https://www.nature.com/articles/s41597-026-09045-7_reference.pdf"
-        },
-        {
-          "title": "Energy-load trade-off in a 15 MW semi-submersible floating wind turbine integrated with oscillating water columns: A fully coupled nonlinear aero\u2013hydro\u2013thermo\u2013mooring study",
-          "date": "2026-12-12",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S0029801826055253/pdf"
-        },
-        {
-          "title": "An exploration of the influence of near-inertial currents on surface waves in idealized simulations",
-          "date": "2026-12-10",
-          "venue": "",
-          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15013750/v1"
         }
       ]
     }
