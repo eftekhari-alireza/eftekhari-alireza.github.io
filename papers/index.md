@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-20** · Showing results since **2025**_
+_Last update: **2026-12-21** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -19,11 +19,11 @@ _Last update: **2026-12-20** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise](https://www.nature.com/articles/s43247-026-04281-6_reference.pdf) · 2026-12-20
 - [A Biophysical Model to Identify Potential Larval Retention Areas for Fenneropenaeus chinensis Following Stock Enhancement](https://www.mdpi.com/2079-7737/15/24/2397/pdf) · 2026-12-18
 - [Tools to steer breakwater predictive maintenance](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1998301/pdf) · 2026-12-17
 - [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
 - [Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves](https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519) · 2026-12-16
-- [Linear Sea Currents Driven by Wind: Parallel Computation on Graphics Processing Units](https://www.mdpi.com/2227-9717/14/24/4100/pdf) · 2026-12-16
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -69,8 +69,8 @@ _Last update: **2026-12-20** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise](https://www.nature.com/articles/s43247-026-04281-6_reference.pdf) · 2026-12-20
 - [Recent morphosedimentary changes in urban beaches of Ilhéus City, Northeast Brazil: A remote sensing and probabilistic approach](https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf) · 2026-12-17
 - [Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf) · 2026-12-17
 - [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
 - [Physics and AI-based modelling for floating photovoltaic systems: A Review](https://doi.org/10.1016/j.oceaneng.2026.130147) · 2026-12-16
-- [A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast](https://www.nature.com/articles/s41597-026-09045-7_reference.pdf) · 2026-12-14

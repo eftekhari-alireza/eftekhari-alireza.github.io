@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "year_from": 2025,
   "items": [
     {
@@ -43,6 +43,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
+          "date": "2026-12-20",
+          "venue": "",
+          "link": "https://www.nature.com/articles/s43247-026-04281-6_reference.pdf"
+        },
+        {
           "title": "A Biophysical Model to Identify Potential Larval Retention Areas for Fenneropenaeus chinensis Following Stock Enhancement",
           "date": "2026-12-18",
           "venue": "",
@@ -65,12 +71,6 @@
           "date": "2026-12-16",
           "venue": "",
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519"
-        },
-        {
-          "title": "Linear Sea Currents Driven by Wind: Parallel Computation on Graphics Processing Units",
-          "date": "2026-12-16",
-          "venue": "",
-          "link": "https://www.mdpi.com/2227-9717/14/24/4100/pdf"
         }
       ]
     },
@@ -223,6 +223,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
+          "date": "2026-12-20",
+          "venue": "",
+          "link": "https://www.nature.com/articles/s43247-026-04281-6_reference.pdf"
+        },
+        {
           "title": "Recent morphosedimentary changes in urban beaches of Ilh\u00e9us City, Northeast Brazil: A remote sensing and probabilistic approach",
           "date": "2026-12-17",
           "venue": "",
@@ -245,12 +251,6 @@
           "date": "2026-12-16",
           "venue": "",
           "link": "https://doi.org/10.1016/j.oceaneng.2026.130147"
-        },
-        {
-          "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
-          "date": "2026-12-14",
-          "venue": "",
-          "link": "https://www.nature.com/articles/s41597-026-09045-7_reference.pdf"
         }
       ]
     }
