@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "year_from": 2025,
   "items": [
     {
@@ -43,6 +43,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "ReDef v1.0, a deflation warm-start module with reusable spectral bases for accelerating non-hydrostatic pressure solver in MITgcm (checkpoint69e)",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5571/egusphere-2026-5571.pdf"
+        },
+        {
           "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
           "date": "2026-12-20",
           "venue": "",
@@ -65,12 +71,6 @@
           "date": "2026-12-17",
           "venue": "",
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
-        },
-        {
-          "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
-          "date": "2026-12-16",
-          "venue": "",
-          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519"
         }
       ]
     },
@@ -121,28 +121,28 @@
           "link": "https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf"
         },
         {
-          "title": "Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta",
-          "date": "2026-12-17",
+          "title": "COASTAL ANALYSES FOR A NEW BRIDGE AND CAUSEWAY NEAR MOBILE, ALABAMA, USA",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960"
+          "link": "https://doi.org/10.9753/icce.v39.structures.8"
         },
         {
-          "title": "Recent morphosedimentary changes in urban beaches of Ilh\u00e9us City, Northeast Brazil: A remote sensing and probabilistic approach",
-          "date": "2026-12-17",
+          "title": "VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf"
+          "link": "https://doi.org/10.9753/icce.v39.waves.54"
         },
         {
-          "title": "Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure",
-          "date": "2026-12-17",
+          "title": "VALIDATION OF MIKE 21/3 WAVE MODEL FM FOR WAVE RUN-UP AND OVERTOPPING",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf"
+          "link": "https://doi.org/10.9753/icce.v39.papers.43"
         },
         {
-          "title": "Simulated Tidal Current Patterns in Palu Bay Using the SMS RMA2 Model",
-          "date": "2026-12-15",
+          "title": "PROPAGATION AND STORM SURGE SIMULATION OF TROPICAL CYCLONE KYARR IN THE ARABIAN SEA",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://jurnal.ubt.ac.id/index.php/bejts/article/download/1288/712"
+          "link": "https://doi.org/10.9753/icce.v39.papers.8"
         }
       ]
     },
@@ -187,6 +187,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "NUMERICAL MODELING OF HURRICANE-DRIVEN COASTAL PROCESSES AT A FLORIDA BARRIER ISLAND",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://doi.org/10.9753/icce.v39.sediment.42"
+        },
+        {
           "title": "Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta",
           "date": "2026-12-17",
           "venue": "",
@@ -209,12 +215,6 @@
           "date": "2026-12-15",
           "venue": "",
           "link": "https://www.banglajol.info/index.php/BIMRADJ/article/download/95281/61293"
-        },
-        {
-          "title": "Reservoir sedimentation and its implications on storage capacity and socio-economic development in Sub-Saharan Africa: A systematic review",
-          "date": "2026-12-12",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S1998956326006361/pdf"
         }
       ]
     },

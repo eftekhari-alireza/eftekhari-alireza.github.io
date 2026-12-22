@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-21** · Showing results since **2025**_
+_Last update: **2026-12-22** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -19,11 +19,11 @@ _Last update: **2026-12-21** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [ReDef v1.0, a deflation warm-start module with reusable spectral bases for accelerating non-hydrostatic pressure solver in MITgcm (checkpoint69e)](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5571/egusphere-2026-5571.pdf) · 2026-12-21
 - [Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise](https://www.nature.com/articles/s43247-026-04281-6_reference.pdf) · 2026-12-20
 - [A Biophysical Model to Identify Potential Larval Retention Areas for Fenneropenaeus chinensis Following Stock Enhancement](https://www.mdpi.com/2079-7737/15/24/2397/pdf) · 2026-12-18
 - [Tools to steer breakwater predictive maintenance](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1998301/pdf) · 2026-12-17
 - [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
-- [Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves](https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519) · 2026-12-16
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -40,10 +40,10 @@ _Last update: **2026-12-21** · Showing results since **2025**_
 
 **Recent items (OpenAlex):**
 - [Conceptual assessment of potential changes in the Ural River channel resulting from a decline in the Caspian Sea level using numerical modeling](https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf) · 2026-12-31
-- [Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta](https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960) · 2026-12-17
-- [Recent morphosedimentary changes in urban beaches of Ilhéus City, Northeast Brazil: A remote sensing and probabilistic approach](https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf) · 2026-12-17
-- [Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf) · 2026-12-17
-- [Simulated Tidal Current Patterns in Palu Bay Using the SMS RMA2 Model](https://jurnal.ubt.ac.id/index.php/bejts/article/download/1288/712) · 2026-12-15
+- [COASTAL ANALYSES FOR A NEW BRIDGE AND CAUSEWAY NEAR MOBILE, ALABAMA, USA](https://doi.org/10.9753/icce.v39.structures.8) · 2026-12-21
+- [VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT](https://doi.org/10.9753/icce.v39.waves.54) · 2026-12-21
+- [VALIDATION OF MIKE 21/3 WAVE MODEL FM FOR WAVE RUN-UP AND OVERTOPPING](https://doi.org/10.9753/icce.v39.papers.43) · 2026-12-21
+- [PROPAGATION AND STORM SURGE SIMULATION OF TROPICAL CYCLONE KYARR IN THE ARABIAN SEA](https://doi.org/10.9753/icce.v39.papers.8) · 2026-12-21
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 3"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -59,11 +59,11 @@ _Last update: **2026-12-21** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [NUMERICAL MODELING OF HURRICANE-DRIVEN COASTAL PROCESSES AT A FLORIDA BARRIER ISLAND](https://doi.org/10.9753/icce.v39.sediment.42) · 2026-12-21
 - [Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta](https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960) · 2026-12-17
 - [Recent morphosedimentary changes in urban beaches of Ilhéus City, Northeast Brazil: A remote sensing and probabilistic approach](https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf) · 2026-12-17
 - [Integrating Marine renewable energy and hybrid coastal infrastructure for archipelagic climate adaptation in Indonesia](https://link.springer.com/content/pdf/10.1007/s44289-026-00197-3.pdf) · 2026-12-17
 - [An Integrated Approach for Cost-Effective Dredging of the Rabnabad Channel of Payra Port](https://www.banglajol.info/index.php/BIMRADJ/article/download/95281/61293) · 2026-12-15
-- [Reservoir sedimentation and its implications on storage capacity and socio-economic development in Sub-Saharan Africa: A systematic review](https://www.sciencedirect.com/science/article/pii/S1998956326006361/pdf) · 2026-12-12
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Wavewatch"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
