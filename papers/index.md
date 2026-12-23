@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-22** · Showing results since **2025**_
+_Last update: **2026-12-23** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -20,57 +20,57 @@ _Last update: **2026-12-22** · Showing results since **2025**_
 
 **Recent items (OpenAlex):**
 - [ReDef v1.0, a deflation warm-start module with reusable spectral bases for accelerating non-hydrostatic pressure solver in MITgcm (checkpoint69e)](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5571/egusphere-2026-5571.pdf) · 2026-12-21
+- [Deep learning ensemble forecasts of coastal water levels benchmarked against United States operational models](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014647/v1) · 2026-12-21
+- [SCENARIO-BASED MODELING OF BONNET CARRÉ SPILLWAY: HYDRODYNAMIC RESPONSE TO RIVER INFLOWS](https://icce-ojs-tamu.tdl.org/icce/article/download/15307/14578) · 2026-12-21
 - [Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise](https://www.nature.com/articles/s43247-026-04281-6_reference.pdf) · 2026-12-20
 - [A Biophysical Model to Identify Potential Larval Retention Areas for Fenneropenaeus chinensis Following Stock Enhancement](https://www.mdpi.com/2079-7737/15/24/2397/pdf) · 2026-12-18
-- [Tools to steer breakwater predictive maintenance](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1998301/pdf) · 2026-12-17
-- [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
 - [Hydrodynamic performance analysis of horizontal-axis hydraulic turbines in a compact tandem arrangement](https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf) · 2027-01-01
+- [Ten quick tips for improving predictions from lake water quality models](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1015004&type=printable) · 2026-12-21
+- [PERFORMANCE OF OCEAN TURBULENCE CLOSURE MODELS AT THREE U.S. TIDAL ENERGY SITES](https://icce-ojs-tamu.tdl.org/icce/article/download/15234/14505) · 2026-12-21
 - [Machine learning-derived surface turbulence kinetic energy flux parameterization for FVCOM–SWAVE under tropical cyclones](https://doi.org/10.1016/j.seares.2026.102786) · 2026-12-16
 - [Beregning av hydrodynamisk vannkontakt og nettverksanalyse — Resultater fra biosikkerhetsprosjektet OptiLok](https://hdl.handle.net/11250/5613150) · 2026-12-16
-- [Hydrodynamic characteristics and source–receptor response coefficients for quantitative terrigenous pollutant apportionment in Lianyungang coastal waters](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000842/pdf) · 2026-12-14
-- [Assessing micro-power marine energy harvesting and synergistic spatial planning in weak hydrodynamic environments: a case study of Daya Bay, China](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1836951/pdf) · 2026-12-07
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 21"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
 - [Conceptual assessment of potential changes in the Ural River channel resulting from a decline in the Caspian Sea level using numerical modeling](https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf) · 2026-12-31
+- [UPF-GAN: A Rapid Generative Framework for Block-Scale Urban Pluvial Flood Risk Assessment Towards Sustainable Urban Resilience](https://www.mdpi.com/2071-1050/18/24/13088/pdf) · 2026-12-21
 - [COASTAL ANALYSES FOR A NEW BRIDGE AND CAUSEWAY NEAR MOBILE, ALABAMA, USA](https://doi.org/10.9753/icce.v39.structures.8) · 2026-12-21
-- [VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT](https://doi.org/10.9753/icce.v39.waves.54) · 2026-12-21
+- [VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT](https://icce-ojs-tamu.tdl.org/icce/article/download/14889/14160) · 2026-12-21
 - [VALIDATION OF MIKE 21/3 WAVE MODEL FM FOR WAVE RUN-UP AND OVERTOPPING](https://doi.org/10.9753/icce.v39.papers.43) · 2026-12-21
-- [PROPAGATION AND STORM SURGE SIMULATION OF TROPICAL CYCLONE KYARR IN THE ARABIAN SEA](https://doi.org/10.9753/icce.v39.papers.8) · 2026-12-21
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 3"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [DUYNEFONTYN TSUNAMI HAZARD ANALYSIS PART 2: PROBABILISTIC ANALYSIS OF LANDSLIDES](https://icce-ojs-tamu.tdl.org/icce/article/download/15297/14568) · 2026-12-21
 - [A Lagrangian particle modelling framework for aquaculture health and environmental management in Southern Chile](https://eartharxiv.org/repository/object/16680/download/28802/) · 2026-12-14
 - [Residence time under coupled tidal–wind forcing in the funnel-shaped macrotidal Khor-e-Musa Estuary, Iran](https://www.sciencedirect.com/science/article/pii/S2667010026003355/pdf) · 2026-12-11
 - [Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam](https://js.vnu.edu.vn/EES/article/download/5552/4335) · 2026-12-03
 - [Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality](https://www.researchsquare.com/article/rs-11846555/latest.pdf) · 2026-12-02
-- [A Model-Based Decision Analysis for Aquaculture Site Selection in Fjords](https://eu-opensci.org/index.php/aqua/article/download/70799/15214) · 2026-11-19
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Delft3D"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
 - [NUMERICAL MODELING OF HURRICANE-DRIVEN COASTAL PROCESSES AT A FLORIDA BARRIER ISLAND](https://doi.org/10.9753/icce.v39.sediment.42) · 2026-12-21
-- [Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta](https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960) · 2026-12-17
-- [Recent morphosedimentary changes in urban beaches of Ilhéus City, Northeast Brazil: A remote sensing and probabilistic approach](https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf) · 2026-12-17
-- [Integrating Marine renewable energy and hybrid coastal infrastructure for archipelagic climate adaptation in Indonesia](https://link.springer.com/content/pdf/10.1007/s44289-026-00197-3.pdf) · 2026-12-17
-- [An Integrated Approach for Cost-Effective Dredging of the Rabnabad Channel of Payra Port](https://www.banglajol.info/index.php/BIMRADJ/article/download/95281/61293) · 2026-12-15
+- [A 3D CFD FRAMEWORK FOR WAVE-VEGETATION-DIKE INTERACTIONS WITH EXPLICITLY RESOLVED VEGETATION: IMPLICATIONS FOR WAVE ATTENUATION AND DIKE LOADING](https://icce-ojs-tamu.tdl.org/icce/article/download/14821/14092) · 2026-12-21
+- [SHEAR STRESS AND SEDIMENT TRANSPORT AT A WATER INLET IN REEFS](https://icce-ojs-tamu.tdl.org/icce/article/download/14996/14267) · 2026-12-21
+- [QUANTIFYING MORPHOLOGICAL RESPONSE OF OYSTER REEF BREAKWATERS TO TIDAL AND WAVE FORCING](https://icce-ojs-tamu.tdl.org/icce/article/download/15087/14358) · 2026-12-21
+- [Ten quick tips for improving predictions from lake water quality models](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1015004&type=printable) · 2026-12-21
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Wavewatch"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Wave Energy Resource Estimation: A Review of Physics-Constrained Learning and Engineering Assessment](https://www.mdpi.com/2077-1312/14/24/2494/pdf) · 2026-12-21
+- [MEASUREMENTS AND NUMERICAL MODELLING WITH THE SOFTWARE SWASH OF LONG WAVES IN AN OPEN BAY](https://icce-ojs-tamu.tdl.org/icce/article/download/14929/14200) · 2026-12-21
+- [INFRAGRAVITY WAVE-DRIVEN FLOODING: A MULTI-SCALE MODELING FRAMEWORK](https://icce-ojs-tamu.tdl.org/icce/article/download/14909/14180) · 2026-12-21
 - [Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise](https://www.nature.com/articles/s43247-026-04281-6_reference.pdf) · 2026-12-20
 - [Recent morphosedimentary changes in urban beaches of Ilhéus City, Northeast Brazil: A remote sensing and probabilistic approach](https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf) · 2026-12-17
-- [Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf) · 2026-12-17
-- [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
-- [Physics and AI-based modelling for floating photovoltaic systems: A Review](https://doi.org/10.1016/j.oceaneng.2026.130147) · 2026-12-16

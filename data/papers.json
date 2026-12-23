@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "year_from": 2025,
   "items": [
     {
@@ -49,6 +49,18 @@
           "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5571/egusphere-2026-5571.pdf"
         },
         {
+          "title": "Deep learning ensemble forecasts of coastal water levels benchmarked against United States operational models",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014647/v1"
+        },
+        {
+          "title": "SCENARIO-BASED MODELING OF BONNET CARR\u00c9 SPILLWAY: HYDRODYNAMIC RESPONSE TO RIVER INFLOWS",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15307/14578"
+        },
+        {
           "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
           "date": "2026-12-20",
           "venue": "",
@@ -59,18 +71,6 @@
           "date": "2026-12-18",
           "venue": "",
           "link": "https://www.mdpi.com/2079-7737/15/24/2397/pdf"
-        },
-        {
-          "title": "Tools to steer breakwater predictive maintenance",
-          "date": "2026-12-17",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1998301/pdf"
-        },
-        {
-          "title": "Controls on current-induced wave modulation on the Yucatan Shelf",
-          "date": "2026-12-17",
-          "venue": "",
-          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
         }
       ]
     },
@@ -85,6 +85,18 @@
           "link": "https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf"
         },
         {
+          "title": "Ten quick tips for improving predictions from lake water quality models",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1015004&type=printable"
+        },
+        {
+          "title": "PERFORMANCE OF OCEAN TURBULENCE CLOSURE MODELS AT THREE U.S. TIDAL ENERGY SITES",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15234/14505"
+        },
+        {
           "title": "Machine learning-derived surface turbulence kinetic energy flux parameterization for FVCOM\u2013SWAVE under tropical cyclones",
           "date": "2026-12-16",
           "venue": "",
@@ -95,18 +107,6 @@
           "date": "2026-12-16",
           "venue": "",
           "link": "https://hdl.handle.net/11250/5613150"
-        },
-        {
-          "title": "Hydrodynamic characteristics and source\u2013receptor response coefficients for quantitative terrigenous pollutant apportionment in Lianyungang coastal waters",
-          "date": "2026-12-14",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2000842/pdf"
-        },
-        {
-          "title": "Assessing micro-power marine energy harvesting and synergistic spatial planning in weak hydrodynamic environments: a case study of Daya Bay, China",
-          "date": "2026-12-07",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1836951/pdf"
         }
       ]
     },
@@ -121,6 +121,12 @@
           "link": "https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf"
         },
         {
+          "title": "UPF-GAN: A Rapid Generative Framework for Block-Scale Urban Pluvial Flood Risk Assessment Towards Sustainable Urban Resilience",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://www.mdpi.com/2071-1050/18/24/13088/pdf"
+        },
+        {
           "title": "COASTAL ANALYSES FOR A NEW BRIDGE AND CAUSEWAY NEAR MOBILE, ALABAMA, USA",
           "date": "2026-12-21",
           "venue": "",
@@ -130,19 +136,13 @@
           "title": "VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT",
           "date": "2026-12-21",
           "venue": "",
-          "link": "https://doi.org/10.9753/icce.v39.waves.54"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14889/14160"
         },
         {
           "title": "VALIDATION OF MIKE 21/3 WAVE MODEL FM FOR WAVE RUN-UP AND OVERTOPPING",
           "date": "2026-12-21",
           "venue": "",
           "link": "https://doi.org/10.9753/icce.v39.papers.43"
-        },
-        {
-          "title": "PROPAGATION AND STORM SURGE SIMULATION OF TROPICAL CYCLONE KYARR IN THE ARABIAN SEA",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://doi.org/10.9753/icce.v39.papers.8"
         }
       ]
     },
@@ -150,6 +150,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 3\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "DUYNEFONTYN TSUNAMI HAZARD ANALYSIS PART 2: PROBABILISTIC ANALYSIS OF LANDSLIDES",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15297/14568"
+        },
         {
           "title": "A Lagrangian particle modelling framework for aquaculture health and environmental management in Southern Chile",
           "date": "2026-12-14",
@@ -173,12 +179,6 @@
           "date": "2026-12-02",
           "venue": "",
           "link": "https://www.researchsquare.com/article/rs-11846555/latest.pdf"
-        },
-        {
-          "title": "A Model-Based Decision Analysis for Aquaculture Site Selection in Fjords",
-          "date": "2026-11-19",
-          "venue": "",
-          "link": "https://eu-opensci.org/index.php/aqua/article/download/70799/15214"
         }
       ]
     },
@@ -193,28 +193,28 @@
           "link": "https://doi.org/10.9753/icce.v39.sediment.42"
         },
         {
-          "title": "Spatial layout and wave attenuation efficiency of the muddy coastal protection in Vinh Long, Mekong River Delta",
-          "date": "2026-12-17",
+          "title": "A 3D CFD FRAMEWORK FOR WAVE-VEGETATION-DIKE INTERACTIONS WITH EXPLICITLY RESOLVED VEGETATION: IMPLICATIONS FOR WAVE ATTENUATION AND DIKE LOADING",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://czasopisma.bg.ug.edu.pl/index.php/oandhs/article/download/14525/12960"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14821/14092"
         },
         {
-          "title": "Recent morphosedimentary changes in urban beaches of Ilh\u00e9us City, Northeast Brazil: A remote sensing and probabilistic approach",
-          "date": "2026-12-17",
+          "title": "SHEAR STRESS AND SEDIMENT TRANSPORT AT A WATER INLET IN REEFS",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14996/14267"
         },
         {
-          "title": "Integrating Marine renewable energy and hybrid coastal infrastructure for archipelagic climate adaptation in Indonesia",
-          "date": "2026-12-17",
+          "title": "QUANTIFYING MORPHOLOGICAL RESPONSE OF OYSTER REEF BREAKWATERS TO TIDAL AND WAVE FORCING",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://link.springer.com/content/pdf/10.1007/s44289-026-00197-3.pdf"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15087/14358"
         },
         {
-          "title": "An Integrated Approach for Cost-Effective Dredging of the Rabnabad Channel of Payra Port",
-          "date": "2026-12-15",
+          "title": "Ten quick tips for improving predictions from lake water quality models",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://www.banglajol.info/index.php/BIMRADJ/article/download/95281/61293"
+          "link": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1015004&type=printable"
         }
       ]
     },
@@ -222,6 +222,24 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Wave Energy Resource Estimation: A Review of Physics-Constrained Learning and Engineering Assessment",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://www.mdpi.com/2077-1312/14/24/2494/pdf"
+        },
+        {
+          "title": "MEASUREMENTS AND NUMERICAL MODELLING WITH THE SOFTWARE SWASH OF LONG WAVES IN AN OPEN BAY",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14929/14200"
+        },
+        {
+          "title": "INFRAGRAVITY WAVE-DRIVEN FLOODING: A MULTI-SCALE MODELING FRAMEWORK",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14909/14180"
+        },
         {
           "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
           "date": "2026-12-20",
@@ -233,24 +251,6 @@
           "date": "2026-12-17",
           "venue": "",
           "link": "https://link.springer.com/content/pdf/10.1007/s11852-026-01309-z.pdf"
-        },
-        {
-          "title": "Nearshore wave height variability along the County Cork coast, Ireland: a 24-year hindcast and analysis of coastal exposure",
-          "date": "2026-12-17",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.2039374/pdf"
-        },
-        {
-          "title": "Controls on current-induced wave modulation on the Yucatan Shelf",
-          "date": "2026-12-17",
-          "venue": "",
-          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
-        },
-        {
-          "title": "Physics and AI-based modelling for floating photovoltaic systems: A Review",
-          "date": "2026-12-16",
-          "venue": "",
-          "link": "https://doi.org/10.1016/j.oceaneng.2026.130147"
         }
       ]
     }
