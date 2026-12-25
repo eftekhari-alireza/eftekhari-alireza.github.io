@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "year_from": 2025,
   "items": [
     {
@@ -19,12 +19,6 @@
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1"
         },
         {
-          "title": "Interactions of Internal Waves with Topography and Background Flows in the California Current System: Differences between Internal Tides and Near-Inertial Waves",
-          "date": "2026-12-16",
-          "venue": "",
-          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039551.16178519"
-        },
-        {
           "title": "Wave propagation over a submerged bar: laboratory experiments and CROCO-NBQ model configuration",
           "date": "2026-12-15",
           "venue": "",
@@ -35,6 +29,12 @@
           "date": "2026-12-14",
           "venue": "",
           "link": "https://eartharxiv.org/repository/object/16680/download/28802/"
+        },
+        {
+          "title": "SWEET \u2013 Shallow Water Equation Environment for Tests v1.0",
+          "date": "2026-12-07",
+          "venue": "",
+          "link": "https://gmd.copernicus.org/articles/19/11563/2026/gmd-19-11563-2026.pdf"
         }
       ]
     },
@@ -61,16 +61,16 @@
           "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014647/v1"
         },
         {
-          "title": "SCENARIO-BASED MODELING OF BONNET CARR\u00c9 SPILLWAY: HYDRODYNAMIC RESPONSE TO RIVER INFLOWS",
+          "title": "REPAIR AND REHABILITATION OF CUBE-ARMORED MOUND BREAKWATERS",
           "date": "2026-12-21",
           "venue": "",
-          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15307/14578"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15107/14378"
         },
         {
-          "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
-          "date": "2026-12-20",
+          "title": "THE IMPACT OF NEPTUNE PASS ON WATER QUALITY AND SUSPENDED SEDIMENT DYNAMICS USING MSBCOAWST",
+          "date": "2026-12-21",
           "venue": "",
-          "link": "https://www.nature.com/articles/s43247-026-04281-6_reference.pdf"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14826/14097"
         }
       ]
     },
@@ -130,19 +130,19 @@
           "title": "COASTAL ANALYSES FOR A NEW BRIDGE AND CAUSEWAY NEAR MOBILE, ALABAMA, USA",
           "date": "2026-12-21",
           "venue": "",
-          "link": "https://doi.org/10.9753/icce.v39.structures.8"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15106/14377"
+        },
+        {
+          "title": "COUPLED ANALYSIS OF SEDIMENT TRANSPORT AND WAVES FOR BEACH EROSION AND RIVER OUTFALL STABILIZATION",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14802/14073"
         },
         {
           "title": "VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT",
           "date": "2026-12-21",
           "venue": "",
           "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14889/14160"
-        },
-        {
-          "title": "VALIDATION OF MIKE 21/3 WAVE MODEL FM FOR WAVE RUN-UP AND OVERTOPPING",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://doi.org/10.9753/icce.v39.papers.43"
         }
       ]
     },
@@ -150,6 +150,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 3\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "VALIDATION OF MIKE 21/3 WAVE MODEL FM FOR WAVE RUN-UP AND OVERTOPPING",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14825/14096"
+        },
         {
           "title": "DUYNEFONTYN TSUNAMI HAZARD ANALYSIS PART 2: PROBABILISTIC ANALYSIS OF LANDSLIDES",
           "date": "2026-12-21",
@@ -173,12 +179,6 @@
           "date": "2026-12-03",
           "venue": "",
           "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
-        },
-        {
-          "title": "Seiche-driven water exchange within the shallow embayments of Toronto Harbour: implications for thermal regime and water quality",
-          "date": "2026-12-02",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-11846555/latest.pdf"
         }
       ]
     },
@@ -187,10 +187,16 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "Safeguarding Aging Levees in an Uncertain Future: An Interdisciplinary Framework for Levee Adaptation",
+          "date": "2026-12-23",
+          "venue": "",
+          "link": "https://unu.edu/sites/default/files/2026-12/Safeguarding-Aging-Levees-in-an-Uncertain-Future-2026.pdf"
+        },
+        {
           "title": "NUMERICAL MODELING OF HURRICANE-DRIVEN COASTAL PROCESSES AT A FLORIDA BARRIER ISLAND",
           "date": "2026-12-21",
           "venue": "",
-          "link": "https://doi.org/10.9753/icce.v39.sediment.42"
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15003/14274"
         },
         {
           "title": "A 3D CFD FRAMEWORK FOR WAVE-VEGETATION-DIKE INTERACTIONS WITH EXPLICITLY RESOLVED VEGETATION: IMPLICATIONS FOR WAVE ATTENUATION AND DIKE LOADING",
@@ -199,22 +205,16 @@
           "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14821/14092"
         },
         {
+          "title": "COUPLED ANALYSIS OF SEDIMENT TRANSPORT AND WAVES FOR BEACH EROSION AND RIVER OUTFALL STABILIZATION",
+          "date": "2026-12-21",
+          "venue": "",
+          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14802/14073"
+        },
+        {
           "title": "SHEAR STRESS AND SEDIMENT TRANSPORT AT A WATER INLET IN REEFS",
           "date": "2026-12-21",
           "venue": "",
           "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14996/14267"
-        },
-        {
-          "title": "QUANTIFYING MORPHOLOGICAL RESPONSE OF OYSTER REEF BREAKWATERS TO TIDAL AND WAVE FORCING",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15087/14358"
-        },
-        {
-          "title": "Ten quick tips for improving predictions from lake water quality models",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1015004&type=printable"
         }
       ]
     },
@@ -222,6 +222,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Natural vs. Silvofishery mangroves: Uncovering the greater support for coastal livelihoods in Northern Central Java, Indonesia",
+          "date": "2026-12-23",
+          "venue": "",
+          "link": "https://www.sciencedirect.com/science/article/pii/S2212041626001373/pdf"
+        },
         {
           "title": "Physics-guided graph neural networks for significant wave height forecasting in complex coastal regions",
           "date": "2026-12-23",
@@ -245,12 +251,6 @@
           "date": "2026-12-21",
           "venue": "",
           "link": "https://www.mdpi.com/2077-1312/14/24/2494/pdf"
-        },
-        {
-          "title": "MEASUREMENTS AND NUMERICAL MODELLING WITH THE SOFTWARE SWASH OF LONG WAVES IN AN OPEN BAY",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14929/14200"
         }
       ]
     }
