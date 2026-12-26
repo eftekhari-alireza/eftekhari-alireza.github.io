@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-25** · Showing results since **2025**_
+_Last update: **2026-12-26** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -11,19 +11,19 @@ _Last update: **2026-12-25** · Showing results since **2025**_
 **Recent items (OpenAlex):**
 - [Influence of river plumes and wave-driven resuspension on coastal suspended sediment along a contrasting coastline](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7989/egusphere-2026-7989.pdf) · 2026-12-17
 - [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
+- [Contrasting Submesoscale Energy Pathways Within and Below the Surface Mixed Layer Over Archipelagic Topography in the Central South China Sea](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024661) · 2026-12-16
 - [Wave propagation over a submerged bar: laboratory experiments and CROCO-NBQ model configuration](https://zenodo.org/records/25243864/files/Beji_bar_1993_CROCO.pdf) · 2026-12-15
 - [A Lagrangian particle modelling framework for aquaculture health and environmental management in Southern Chile](https://eartharxiv.org/repository/object/16680/download/28802/) · 2026-12-14
-- [SWEET – Shallow Water Equation Environment for Tests v1.0](https://gmd.copernicus.org/articles/19/11563/2026/gmd-19-11563-2026.pdf) · 2026-12-07
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) ROMS
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Increasing global co-occurrence of rapid intensification and slow motion in tropical cyclones](https://www.researchsquare.com/article/rs-12237702/v1.pdf?c=1798207843000) · 2026-12-25
+- [Digital Twins and Physics-Informed Artificial Intelligence for Renewable Energy Conversion Machinery: A Systematic Review from Multiphysics Simulation and Experimental Correlation to Predictive Operation](https://www.mdpi.com/1996-1073/20/1/67/pdf) · 2026-12-24
 - [Reduced-order modelling of nonlinear wind turbine blade vibrations in an unsteady aeroelastic framework](https://wes.copernicus.org/articles/11/4649/2026/wes-11-4649-2026.pdf) · 2026-12-23
 - [ReDef v1.0, a deflation warm-start module with reusable spectral bases for accelerating non-hydrostatic pressure solver in MITgcm (checkpoint69e)](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5571/egusphere-2026-5571.pdf) · 2026-12-21
 - [Deep learning ensemble forecasts of coastal water levels benchmarked against United States operational models](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014647/v1) · 2026-12-21
-- [REPAIR AND REHABILITATION OF CUBE-ARMORED MOUND BREAKWATERS](https://icce-ojs-tamu.tdl.org/icce/article/download/15107/14378) · 2026-12-21
-- [THE IMPACT OF NEPTUNE PASS ON WATER QUALITY AND SUSPENDED SEDIMENT DYNAMICS USING MSBCOAWST](https://icce-ojs-tamu.tdl.org/icce/article/download/14826/14097) · 2026-12-21
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) FVCOM
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -31,9 +31,9 @@ _Last update: **2026-12-25** · Showing results since **2025**_
 **Recent items (OpenAlex):**
 - [Hydrodynamic performance analysis of horizontal-axis hydraulic turbines in a compact tandem arrangement](https://brodogradnja.fsb.hr/wp-content/uploads/sites/25/2026/12/No1_13.pdf) · 2027-01-01
 - [Physics-guided graph neural networks for significant wave height forecasting in complex coastal regions](https://papers.ssrn.com/sol3/Delivery.cfm/7364501.pdf?abstractid=7364501&mirid=1) · 2026-12-23
+- [Seasonal Variability and Multi Driver Interactions During Cyclone Induced Compound Flooding: Insights Using a Sequentially Coupled Modeling Approach](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfr3.70288) · 2026-12-23
 - [Ten quick tips for improving predictions from lake water quality models](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1015004&type=printable) · 2026-12-21
 - [PERFORMANCE OF OCEAN TURBULENCE CLOSURE MODELS AT THREE U.S. TIDAL ENERGY SITES](https://icce-ojs-tamu.tdl.org/icce/article/download/15234/14505) · 2026-12-21
-- [Machine learning-derived surface turbulence kinetic energy flux parameterization for FVCOM–SWAVE under tropical cyclones](https://doi.org/10.1016/j.seares.2026.102786) · 2026-12-16
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 21"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -69,8 +69,8 @@ _Last update: **2026-12-25** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Hydrodynamic conversion in oscillating-water-column wave energy converters equipped with linear and non-linear air turbines](https://www.sciencedirect.com/science/article/pii/S0029801826059500/pdf) · 2026-12-24
 - [Natural vs. Silvofishery mangroves: Uncovering the greater support for coastal livelihoods in Northern Central Java, Indonesia](https://www.sciencedirect.com/science/article/pii/S2212041626001373/pdf) · 2026-12-23
 - [Physics-guided graph neural networks for significant wave height forecasting in complex coastal regions](https://papers.ssrn.com/sol3/Delivery.cfm/7364501.pdf?abstractid=7364501&mirid=1) · 2026-12-23
 - [Match-up database of Sentinel-1 wave mode and SWOT KaRIn: wave heights and other parameters](https://doi.org/10.17882/122685) · 2026-12-23
 - [A relocatable HRES wave forecast system for coastal wave energy infrastructures management](https://www.researchsquare.com/article/rs-12059141/v1.pdf?c=1797976935000) · 2026-12-22
-- [Wave Energy Resource Estimation: A Review of Physics-Constrained Learning and Engineering Assessment](https://www.mdpi.com/2077-1312/14/24/2494/pdf) · 2026-12-21
