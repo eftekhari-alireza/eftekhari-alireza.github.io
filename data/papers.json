@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "year_from": 2025,
   "items": [
     {
@@ -121,6 +121,12 @@
           "link": "https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf"
         },
         {
+          "title": "Modeled Thermal Sensitivity of a Shallow Coastal Lagoon to Atmospheric and Oceanic Climate Change",
+          "date": "2026-12-25",
+          "venue": "",
+          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC025182"
+        },
+        {
           "title": "UPF-GAN: A Rapid Generative Framework for Block-Scale Urban Pluvial Flood Risk Assessment Towards Sustainable Urban Resilience",
           "date": "2026-12-21",
           "venue": "",
@@ -137,12 +143,6 @@
           "date": "2026-12-21",
           "venue": "",
           "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14802/14073"
-        },
-        {
-          "title": "VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14889/14160"
         }
       ]
     },

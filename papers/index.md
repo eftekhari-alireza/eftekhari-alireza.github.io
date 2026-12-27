@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-26** · Showing results since **2025**_
+_Last update: **2026-12-27** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -40,10 +40,10 @@ _Last update: **2026-12-26** · Showing results since **2025**_
 
 **Recent items (OpenAlex):**
 - [Conceptual assessment of potential changes in the Ural River channel resulting from a decline in the Caspian Sea level using numerical modeling](https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf) · 2026-12-31
+- [Modeled Thermal Sensitivity of a Shallow Coastal Lagoon to Atmospheric and Oceanic Climate Change](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC025182) · 2026-12-25
 - [UPF-GAN: A Rapid Generative Framework for Block-Scale Urban Pluvial Flood Risk Assessment Towards Sustainable Urban Resilience](https://www.mdpi.com/2071-1050/18/24/13088/pdf) · 2026-12-21
 - [COASTAL ANALYSES FOR A NEW BRIDGE AND CAUSEWAY NEAR MOBILE, ALABAMA, USA](https://icce-ojs-tamu.tdl.org/icce/article/download/15106/14377) · 2026-12-21
 - [COUPLED ANALYSIS OF SEDIMENT TRANSPORT AND WAVES FOR BEACH EROSION AND RIVER OUTFALL STABILIZATION](https://icce-ojs-tamu.tdl.org/icce/article/download/14802/14073) · 2026-12-21
-- [VESSEL WAKE DYNAMICS IN URBAN PORTS: REAL-WORLD ANALYSIS FOR URBAN COASTAL MANAGEMENT](https://icce-ojs-tamu.tdl.org/icce/article/download/14889/14160) · 2026-12-21
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "MIKE 3"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
