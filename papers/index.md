@@ -3,17 +3,17 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-27** · Showing results since **2025**_
+_Last update: **2026-12-28** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Development of sedSurfFoam and its application to sandbar migration](https://www.sciencedirect.com/science/article/pii/S0141118726004815/pdf) · 2026-12-26
 - [Influence of river plumes and wave-driven resuspension on coastal suspended sediment along a contrasting coastline](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7989/egusphere-2026-7989.pdf) · 2026-12-17
 - [Controls on current-induced wave modulation on the Yucatan Shelf](https://essopenarchive.org/doi/pdf/10.22541/essoar.15014252/v1) · 2026-12-17
 - [Contrasting Submesoscale Energy Pathways Within and Below the Surface Mixed Layer Over Archipelagic Topography in the Central South China Sea](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024661) · 2026-12-16
 - [Wave propagation over a submerged bar: laboratory experiments and CROCO-NBQ model configuration](https://zenodo.org/records/25243864/files/Beji_bar_1993_CROCO.pdf) · 2026-12-15
-- [A Lagrangian particle modelling framework for aquaculture health and environmental management in Southern Chile](https://eartharxiv.org/repository/object/16680/download/28802/) · 2026-12-14
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) ROMS
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
