@@ -3,7 +3,7 @@ layout: page
 title: Latest Research (auto-updated)
 permalink: /papers/
 ---
-_Last update: **2026-12-28** · Showing results since **2025**_
+_Last update: **2026-12-29** · Showing results since **2025**_
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) CROCO
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
@@ -59,11 +59,11 @@ _Last update: **2026-12-28** · Showing results since **2025**_
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
 
 **Recent items (OpenAlex):**
+- [Ảnh hưởng của xử lý nước thải và cấu hình xả đến oxy hòa tan và amoni trên sông Sài Gòn bằng mô hình D-Flow FM ghép DELWAQ](https://zenodo.org/records/25688265/files/HTC-SCI-03D.pdf) · 2026-12-27
 - [Safeguarding Aging Levees in an Uncertain Future: An Interdisciplinary Framework for Levee Adaptation](https://unu.edu/sites/default/files/2026-12/Safeguarding-Aging-Levees-in-an-Uncertain-Future-2026.pdf) · 2026-12-23
 - [NUMERICAL MODELING OF HURRICANE-DRIVEN COASTAL PROCESSES AT A FLORIDA BARRIER ISLAND](https://icce-ojs-tamu.tdl.org/icce/article/download/15003/14274) · 2026-12-21
 - [A 3D CFD FRAMEWORK FOR WAVE-VEGETATION-DIKE INTERACTIONS WITH EXPLICITLY RESOLVED VEGETATION: IMPLICATIONS FOR WAVE ATTENUATION AND DIKE LOADING](https://icce-ojs-tamu.tdl.org/icce/article/download/14821/14092) · 2026-12-21
 - [COUPLED ANALYSIS OF SEDIMENT TRANSPORT AND WAVES FOR BEACH EROSION AND RIVER OUTFALL STABILIZATION](https://icce-ojs-tamu.tdl.org/icce/article/download/14802/14073) · 2026-12-21
-- [SHEAR STRESS AND SEDIMENT TRANSPORT AT A WATER INLET IN REEFS](https://icce-ojs-tamu.tdl.org/icce/article/download/14996/14267) · 2026-12-21
 
 ## ("numerical modeling" OR "numerical modelling") (ocean OR coastal) "Wavewatch"
 [Google Scholar (sorted by date)](https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1)
