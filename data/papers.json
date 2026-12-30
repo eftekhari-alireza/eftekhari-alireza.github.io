@@ -1,11 +1,17 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "year_from": 2025,
   "items": [
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) CROCO",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Configuration and evaluation of a high-resolution CROCO ocean circulation hindcast for the southern Humboldt Current System (1993-2023)",
+          "date": "2026-12-28",
+          "venue": "",
+          "link": "https://zenodo.org/records/25722281/files/Salas_Vasquez_CROCO_Evaluation.pdf"
+        },
         {
           "title": "Development of sedSurfFoam and its application to sandbar migration",
           "date": "2026-12-26",
@@ -29,12 +35,6 @@
           "date": "2026-12-16",
           "venue": "",
           "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JC024661"
-        },
-        {
-          "title": "Wave propagation over a submerged bar: laboratory experiments and CROCO-NBQ model configuration",
-          "date": "2026-12-15",
-          "venue": "",
-          "link": "https://zenodo.org/records/25243864/files/Beji_bar_1993_CROCO.pdf"
         }
       ]
     },
@@ -42,6 +42,12 @@
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) ROMS",
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Learning-based statistical downscaling of coastal surface currents using a bottleneck FNO-U-Net",
+          "date": "2026-12-28",
+          "venue": "",
+          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1982044/pdf"
+        },
         {
           "title": "Increasing global co-occurrence of rapid intensification and slow motion in tropical cyclones",
           "date": "2026-12-25",
@@ -65,12 +71,6 @@
           "date": "2026-12-21",
           "venue": "",
           "link": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5571/egusphere-2026-5571.pdf"
-        },
-        {
-          "title": "Deep learning ensemble forecasts of coastal water levels benchmarked against United States operational models",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://essopenarchive.org/doi/pdf/10.22541/essoar.15014647/v1"
         }
       ]
     },
@@ -190,7 +190,7 @@
           "title": "\u1ea2nh h\u01b0\u1edfng c\u1ee7a x\u1eed l\u00fd n\u01b0\u1edbc th\u1ea3i v\u00e0 c\u1ea5u h\u00ecnh x\u1ea3 \u0111\u1ebfn oxy h\u00f2a tan v\u00e0 amoni tr\u00ean s\u00f4ng S\u00e0i G\u00f2n b\u1eb1ng m\u00f4 h\u00ecnh D-Flow FM gh\u00e9p DELWAQ",
           "date": "2026-12-27",
           "venue": "",
-          "link": "https://zenodo.org/records/25688265/files/HTC-SCI-03D.pdf"
+          "link": "https://www.moitruonghtc.com/nghien-cuu-khoa-hoc/htc-sci-03d-2026"
         },
         {
           "title": "Safeguarding Aging Levees in an Uncertain Future: An Interdisciplinary Framework for Levee Adaptation",
@@ -223,6 +223,12 @@
       "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
+          "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
+          "date": "2026-12-30",
+          "venue": "",
+          "link": "https://www.nature.com/articles/s41597-026-09045-7_reference.pdf"
+        },
+        {
           "title": "Hydrodynamic conversion in oscillating-water-column wave energy converters equipped with linear and non-linear air turbines",
           "date": "2026-12-24",
           "venue": "",
@@ -245,12 +251,6 @@
           "date": "2026-12-23",
           "venue": "",
           "link": "https://doi.org/10.17882/122685"
-        },
-        {
-          "title": "A relocatable HRES wave forecast system for coastal wave energy infrastructures management",
-          "date": "2026-12-22",
-          "venue": "",
-          "link": "https://www.researchsquare.com/article/rs-12059141/v1.pdf?c=1797976935000"
         }
       ]
     }
