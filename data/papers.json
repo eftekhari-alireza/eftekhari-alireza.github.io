@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
-  "year_from": 2025,
+  "date": "2027-01-01",
+  "year_from": 2026,
   "items": [
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) CROCO",
-      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
+      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+CROCO&hl=en&as_ylo=2026&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
           "title": "Origins and Effects of Resolution\u2010Dependent Discretization Biases in Ocean Biogeochemical Simulations",
@@ -40,7 +40,7 @@
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) ROMS",
-      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
+      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+ROMS&hl=en&as_ylo=2026&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
           "title": "A process-based screening framework for coastal reservoirs",
@@ -55,6 +55,12 @@
           "link": "https://www.nature.com/articles/s43247-026-04281-6_reference.pdf"
         },
         {
+          "title": "Systems Volcanology: a transdisciplinary paradigm integrating Complex Systems Science and Systems Thinking",
+          "date": "2026-12-30",
+          "venue": "",
+          "link": "https://eartharxiv.org/repository/object/17102/download/29449/"
+        },
+        {
           "title": "Origins and Effects of Resolution\u2010Dependent Discretization Biases in Ocean Biogeochemical Simulations",
           "date": "2026-12-29",
           "venue": "",
@@ -65,18 +71,12 @@
           "date": "2026-12-29",
           "venue": "",
           "link": "https://www.mdpi.com/1996-1073/20/1/152/pdf"
-        },
-        {
-          "title": "Learning-based statistical downscaling of coastal surface currents using a bottleneck FNO-U-Net",
-          "date": "2026-12-28",
-          "venue": "",
-          "link": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1982044/pdf"
         }
       ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) FVCOM",
-      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
+      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+FVCOM&hl=en&as_ylo=2026&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
           "title": "Hydrodynamic performance analysis of horizontal-axis hydraulic turbines in a compact tandem arrangement",
@@ -91,6 +91,12 @@
           "link": "https://www.nature.com/articles/s41612-026-01573-8_reference.pdf"
         },
         {
+          "title": "Quantifying Wave-Enhanced Turbulence in the Surf Zone: RANS Simulation and Parameterization",
+          "date": "2026-12-30",
+          "venue": "",
+          "link": "https://www.mdpi.com/2077-1312/15/1/30/pdf"
+        },
+        {
           "title": "Physics-guided graph neural networks for significant wave height forecasting in complex coastal regions",
           "date": "2026-12-23",
           "venue": "",
@@ -101,24 +107,24 @@
           "date": "2026-12-23",
           "venue": "",
           "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfr3.70288"
-        },
-        {
-          "title": "Ten quick tips for improving predictions from lake water quality models",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1015004&type=printable"
         }
       ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 21\"",
-      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
+      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+21%22&hl=en&as_ylo=2026&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
           "title": "Conceptual assessment of potential changes in the Ural River channel resulting from a decline in the Caspian Sea level using numerical modeling",
           "date": "2026-12-31",
           "venue": "",
           "link": "https://vestnik-ngo.kz/2707-4226/article/download/109016/pdf"
+        },
+        {
+          "title": "Hydro-morphological evolution of Bhasan Char island: a review of remote sensing evidence and modelling implications for sustainable human settlement",
+          "date": "2026-12-30",
+          "venue": "",
+          "link": "https://zenodo.org/records/25780229/files/A-3.pdf"
         },
         {
           "title": "Modeled Thermal Sensitivity of a Shallow Coastal Lagoon to Atmospheric and Oceanic Climate Change",
@@ -137,19 +143,25 @@
           "date": "2026-12-21",
           "venue": "",
           "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/15106/14377"
-        },
-        {
-          "title": "COUPLED ANALYSIS OF SEDIMENT TRANSPORT AND WAVES FOR BEACH EROSION AND RIVER OUTFALL STABILIZATION",
-          "date": "2026-12-21",
-          "venue": "",
-          "link": "https://icce-ojs-tamu.tdl.org/icce/article/download/14802/14073"
         }
       ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"MIKE 3\"",
-      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
+      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22MIKE+3%22&hl=en&as_ylo=2026&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
+        {
+          "title": "Hysteretic Dynamic Momentum Formulation for Dam-Break Free Surface Profiles",
+          "date": "2026-12-30",
+          "venue": "",
+          "link": "https://www.mdpi.com/2813-4648/5/1/2/pdf"
+        },
+        {
+          "title": "Three-dimensional Numerical Assessment of the Hydrodynamic Effects of Floating Offshore Wind Farms in the Northern Ionian Sea",
+          "date": "2026-12-30",
+          "venue": "",
+          "link": "http://www.sciresit.it/article/download/14094/12208"
+        },
         {
           "title": "VALIDATION OF MIKE 21/3 WAVE MODEL FM FOR WAVE RUN-UP AND OVERTOPPING",
           "date": "2026-12-21",
@@ -167,24 +179,12 @@
           "date": "2026-12-14",
           "venue": "",
           "link": "https://eartharxiv.org/repository/object/16680/download/28802/"
-        },
-        {
-          "title": "Residence time under coupled tidal\u2013wind forcing in the funnel-shaped macrotidal Khor-e-Musa Estuary, Iran",
-          "date": "2026-12-11",
-          "venue": "",
-          "link": "https://www.sciencedirect.com/science/article/pii/S2667010026003355/pdf"
-        },
-        {
-          "title": "Assessment of Turbidity Dispersion Mechanism Associated with Marine Sediment Disposal: A Case study of the Coastal Area of Quang Tri Province, Vietnam",
-          "date": "2026-12-03",
-          "venue": "",
-          "link": "https://js.vnu.edu.vn/EES/article/download/5552/4335"
         }
       ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Delft3D\"",
-      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
+      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Delft3D%22&hl=en&as_ylo=2026&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
           "title": "Assessing the Importance of the Near\u2010Field Plume State on Estuarine Dynamics Under Varying Wind Directions",
@@ -199,28 +199,28 @@
           "link": "https://www.nature.com/articles/s43247-026-04106-6_reference.pdf"
         },
         {
-          "title": "One Map Is Not Enough: Empirical Validation of Philippine Typhoon Hazard Maps and Physics-Based Storm-Surge Modelling of Typhoon Odette (Metro Cebu, 2021)",
-          "date": "2026-12-29",
+          "title": "Hydro-morphological evolution of Bhasan Char island: a review of remote sensing evidence and modelling implications for sustainable human settlement",
+          "date": "2026-12-30",
           "venue": "",
-          "link": "https://zenodo.org/records/25744005/files/TEE-One-map-is-not-enough.pdf"
+          "link": "https://zenodo.org/records/25780229/files/A-3.pdf"
         },
         {
-          "title": "\u1ea2nh h\u01b0\u1edfng c\u1ee7a x\u1eed l\u00fd n\u01b0\u1edbc th\u1ea3i v\u00e0 c\u1ea5u h\u00ecnh x\u1ea3 \u0111\u1ebfn oxy h\u00f2a tan v\u00e0 amoni tr\u00ean s\u00f4ng S\u00e0i G\u00f2n b\u1eb1ng m\u00f4 h\u00ecnh D-Flow FM gh\u00e9p DELWAQ",
-          "date": "2026-12-27",
+          "title": "Water Piling\u2010Up Enhances Sediment Transport and Deposition in Vegetated Deltaic Floodplains",
+          "date": "2026-12-30",
           "venue": "",
-          "link": "https://files.moitruonghtc.com/nghien-cuu/HTC-SCI-03D.pdf"
+          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2025JF008704"
         },
         {
-          "title": "Safeguarding Aging Levees in an Uncertain Future: An Interdisciplinary Framework for Levee Adaptation",
-          "date": "2026-12-23",
+          "title": "The Biomorphodynamic Interaction Between Seagrass, Mangroves, and Stopbanks During Sea Level Rise",
+          "date": "2026-12-30",
           "venue": "",
-          "link": "https://unu.edu/sites/default/files/2026-12/Safeguarding-Aging-Levees-in-an-Uncertain-Future-2026.pdf"
+          "link": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026JF009134"
         }
       ]
     },
     {
       "query": "(\"numerical modeling\" OR \"numerical modelling\") (ocean OR coastal) \"Wavewatch\"",
-      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2025&scisbd=1&as_sdt=1%2C5&as_vis=1",
+      "scholar_url": "https://scholar.google.com/scholar?q=%28%22numerical+modeling%22+OR+%22numerical+modelling%22%29+%28ocean+OR+coastal%29+%22Wavewatch%22&hl=en&as_ylo=2026&scisbd=1&as_sdt=1%2C5&as_vis=1",
       "openalex": [
         {
           "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
